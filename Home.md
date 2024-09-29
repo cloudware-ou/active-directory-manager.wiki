@@ -22,3 +22,5 @@ The primary customers are organizations that utilize Microsoft Active Directory 
 **THAT** Simplifies user data querying and management through a standardized REST API
 **UNLIKE** Expensive existing alternatives.
 **OUR PRODUCT** Offers an affordable, OpenAPI-based interface, promoting easier integration with other software systems.
+
+As part of the course Software Project in University of Tartu, our team, mentors and the client have agreed that we would be finishing AT LEAST parts 2 and 3 of the project defined above. Currently, the Rest-API part has a "should-have" priority.
