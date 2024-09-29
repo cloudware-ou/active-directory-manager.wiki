@@ -18,7 +18,7 @@ The primary customers are organizations that utilize Microsoft Active Directory 
 
 **FOR** Companies using Microsoft infrastructure for user management
 **WHO** Need a cost-effective, standardized way to integrate non-Microsoft systems with Active Directory.
-**THE (PRODUCT NAME)** is a flexible Active Directory integration tool
+**THE [active-directory-cmdlets]** is a flexible Active Directory integration tool
 **THAT** Simplifies user data querying and management through a standardized REST API
 **UNLIKE** Expensive existing alternatives.
 **OUR PRODUCT** Offers an affordable, OpenAPI-based interface, promoting easier integration with other software systems.
