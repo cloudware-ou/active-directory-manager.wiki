@@ -1,6 +1,6 @@
 # Functional requirements
 ## User Account Management
-1. As a user, I want to query user accounts in AD so that I can retrieve user details. (See [#5](../../issues/5), [#6](../../issues/6))
+1. As a user, I want to query user accounts in AD so that I can retrieve user details. (See [#5](../issues/5), [#6](../../issues/6))
 2. As a user, I want to create new user accounts in AD through the REST API so that I can automate account management. (See [#7](../../issues/7), [#8](../../issues/8), [#9](../../issues/9))
 3. As a user, I want to update user account information in AD to keep user details current. (See [#10](../../issues/10), [#11](../../issues/11), [#12](../../issues/12))
 4. As a user, I want to delete user accounts in AD through the REST API to remove outdated accounts. (See [#14](../../issues/14), [#15](../../issues/15), [#12](../../issues/12))
