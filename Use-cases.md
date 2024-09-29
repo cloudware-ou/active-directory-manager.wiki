@@ -12,10 +12,10 @@
 
 **Main Flow**
 1. **Initiate Account Creation:**
-   - Admin sends a POST request to the REST API with the new user details (e.g., username, email, password).
+   - Admin sends a POST request to the REST API with the new user details.
    
 2. **Validate Input:**
-   - System checks if all required fields are provided and validates the format (e.g., email format).
+   - System checks if all required fields are provided and validates the format.
    - If validation is successful, the command is saved to the database.
    - If validation fails, an error message is returned.
 
