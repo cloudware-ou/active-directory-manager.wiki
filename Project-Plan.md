@@ -8,10 +8,10 @@
 * Priority: Must-have
 * High-Level User Stories
   * Estimate: 5 hours
-* * Create high-level user stories for core functionalities
+  * Create high-level user stories for core functionalities
 * Use Case Specifications
-* * Estimate: 5 hours
-* * Write detailed use case descriptions for key API functionalities
+  * Estimate: 5 hours
+  * Write detailed use case descriptions for key API functionalities
 3. Non-Functional Requirements
 * Priority: Must-have
 * Estimate: 1 hour
@@ -31,39 +31,39 @@
 1. Core API Design
 * Priority: Must-have
 * Create REST API for querying user accounts
-* * Estimate: 12 hours
-* * Design and implement API endpoint for querying AD user accounts
+  * Estimate: 12 hours
+  * Design and implement API endpoint for querying AD user accounts
 * Implement logic for retrieving user details from AD
-* * Estimate: 14 hours
-* * Develop backend logic for pulling user details from Active Directory
+  * Estimate: 14 hours
+  * Develop backend logic for pulling user details from Active Directory
 * Write validation rules for account creation
-* * Estimate: 8 hours
-* * Validate inputs to ensure valid user account details are processed
+  * Estimate: 8 hours
+  * Validate inputs to ensure valid user account details are processed
 2. Application Functionality
 * Priority: Must-have
 * Implement REST API for creating user accounts in AD
-* * Estimate: 12 hours
-* * Design API to create new users in AD
+  * Estimate: 12 hours
+  * Design API to create new users in AD
 * Implement logic for adding users to AD
-* * Estimate: 14 hours
-* * Develop logic to execute AD commands for adding users
+  * Estimate: 14 hours
+  * Develop logic to execute AD commands for adding users
 * Design REST API for updating user details in AD
-* * Estimate: 12 hours
-* * Create the API endpoint for updating user account information
+  * Estimate: 12 hours
+  * Create the API endpoint for updating user account information
 * Implement logic for user detail updates in AD
-* * Estimate: 14 hours
-* * Build logic for updating AD user information and synchronizing changes
+  * Estimate: 14 hours
+  * Build logic for updating AD user information and synchronizing changes
 3. Group Management
 * Priority: Should-have
 * Design REST API for creating groups in AD
-* * Estimate: 12 hours
-* * Implement API to create groups in AD
+  * Estimate: 12 hours
+  * Implement API to create groups in AD
 * Implement logic for adding groups to AD
-* * Estimate: 12 hours
-* * Develop PowerShell integration to add groups to AD
+  * Estimate: 12 hours
+  * Develop PowerShell integration to add groups to AD
 * Validation for group creation
-* * Estimate: 8 hours
-* * Add input validation for creating groups in AD
+  * Estimate: 8 hours
+  * Add input validation for creating groups in AD
 4. Continuous Integration Setup
 * Priority: Must-have
 * Estimate: 5 hours
