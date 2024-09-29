@@ -72,6 +72,12 @@
 * Priority: Should-have
 * Estimate: 5 hours
 * Create detailed input-output examples for key API endpoints
+5. Database Design & Integration
+* Estimate: 15 hours
+* Priority: Must-Have
+* Design database schema to support AD command storage
+* Implement basic CRUD operations in the database
+
 
 ### Iteration 3
 1. Complete Core Functionality
