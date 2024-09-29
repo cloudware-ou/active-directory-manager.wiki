@@ -109,4 +109,4 @@
 * Task Management, Team Communication: Messenger
 
 ## Work Process
-Tasks and solutions are determined in collaboration with the client. Feedback and tasks completeness are also discussed with the client. Project roles are defined above. 
+Tasks and solutions are determined in collaboration with the client. Feedback and tasks completeness are also discussed with the client. Project roles are defined above. The progress is reported to the client, as well as mentors at the University of Tartu.
