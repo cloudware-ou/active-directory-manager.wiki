@@ -1,7 +1,7 @@
 # Functional requirements
 ## User Account Management
 1. As a user, I want to query user accounts in AD so that I can retrieve user details. (See [#5](../issues/5), [#6](../issues/6))
-2. As a user, I want to create new user accounts in AD through the REST API so that I can automate account management. (See [#7](../issues/7), [#8](../issues/8), [#9](../issues/9), [#UC1](../wiki/Use-cases))
+2. As a user, I want to create new user accounts in AD through the REST API so that I can automate account management. (See [#7](../issues/7), [#8](../issues/8), [#9](../issues/9), [#UC1](../wiki/Use-cases#use-case-1-create-new-user-account-in-active-directory))
 3. As a user, I want to update user account information in AD to keep user details current. (See [#10](../issues/10), [#11](../issues/11), [#12](../issues/12))
 4. As a user, I want to delete user accounts in AD through the REST API to remove outdated accounts. (See [#14](../issues/14), [#15](../issues/15), [#12](../issues/12))
 5. As a user, I want to reset user passwords in AD via the REST API to assist with password recovery. (See [#13](../issues/13), [#16](../issues/16))
@@ -25,7 +25,7 @@
 17. As a user, I want the system to write the results of executed commands back to the database to make them accessible to the REST API. (See [#21](../issues/21))
 
 ## Command Execution and Processing
-18. As a user, I want the system to execute commands in the correct order to ensure that dependent operations are handled correctly. (See [#22](../issues/22), [#UC2](../wiki/Use-cases))
+18. As a user, I want the system to execute commands in the correct order to ensure that dependent operations are handled correctly. (See [#22](../issues/22), [#UC2](../wiki/Use-cases#use-case-2-execute-command-on-active-directory))
 19. As a user, I want the system to validate and execute only correctly formatted commands, preventing errors from disrupting Active Directory operations. (Priority: Could-have)
 20. As a user, I want the system to prioritize urgent commands when executing, ensuring critical operations are completed promptly. (Priority: Should-have)
 21. As a user, I want a system to handle command execution errors and log them to provide feedback on failed operations. (See [#23](../issues/23))
