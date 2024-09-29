@@ -6,10 +6,10 @@
 * Develop a clear product vision document
 2. Functional Requirements & Use Cases
 * Priority: Must-have
-* High-Level User Stories (5 hours)
-* * Estimate: 5 hours
+* High-Level User Stories
+  * Estimate: 5 hours
 * * Create high-level user stories for core functionalities
-* Use Case Specifications (5 hours)
+* Use Case Specifications
 * * Estimate: 5 hours
 * * Write detailed use case descriptions for key API functionalities
 3. Non-Functional Requirements
