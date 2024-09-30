@@ -137,10 +137,10 @@
 * Build testing framework for API and PowerShell execution
 
 ### Iteration 4
-**1. Final Functionality & Bug Fixes**
+1. **Final Functionality & Bug Fixes**
 * Implement final changes from customer feedback
 * Resolve critical and high-priority bugs
-**2. Testing & Verification**
+2. **Testing & Verification**
 * Internal acceptance testing
 * Non-functional requirements verification (e.g., performance, usability)
 * Stress-test the application for performance
