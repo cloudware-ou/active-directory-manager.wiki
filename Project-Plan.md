@@ -90,19 +90,19 @@
   * Develop logic to execute AD commands for adding users ([#8](../issues/8))
   * Estimate: 14 hours
 * Design REST API for updating user details in AD
-  * Create the API endpoint for updating user account information
+  * Create the API endpoint for updating user account information ([#10](../issues/10))
   * Estimate: 12 hours
 * Implement logic for user detail updates in AD
-  * Build logic for updating AD user information and synchronizing changes
+  * Build logic for updating AD user information and synchronizing changes ([#11](../issues/11), [#12](../issues/12))
   * Estimate: 14 hours
 * Priority: Must-have
 
 **3. Group Management**
 * Design REST API for creating groups in AD
-  * Implement API to create groups in AD
+  * Implement API to create groups in AD ([#19](../issues/19))
   * Estimate: 12 hours
 * Implement logic for adding groups to AD
-  * Develop PowerShell integration to add groups to AD
+  * Develop PowerShell integration to add groups to AD [#20](../issues/20)
   * Estimate: 12 hours
 * Validation for group creation
   * Add input validation for creating groups in AD
@@ -120,7 +120,7 @@
 * Estimate: 5 hours
 
 **6. Database Design & Integration**
-* Design database schema to support AD command storage
+* Design database schema to support AD command storage [#26](../issues/26)
 * Implement basic CRUD operations in the database
 * Estimate: 15 hours
 * Priority: Must-Have
