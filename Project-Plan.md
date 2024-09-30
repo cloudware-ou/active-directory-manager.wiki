@@ -120,7 +120,7 @@
 * Estimate: 5 hours
 
 **6. Database Design & Integration**
-* Design database schema to support AD command storage [#26](../issues/26)
+* Design database schema to support AD command storage ([#26](../issues/26))
 * Implement basic CRUD operations in the database
 * Estimate: 15 hours
 * Priority: Must-Have
@@ -128,9 +128,9 @@
 
 ### Iteration 3
 1. **Complete Core Functionality**
-* Create REST API for resetting passwords in AD [#13](../issues/13)
-* Design API for enabling/disabling user accounts [#17](../issues/17)
-* Implement logic for enabling/disabling user accounts in AD [#18](../issues/18)
+* Create REST API for resetting passwords in AD ([#13](../issues/13))
+* Design API for enabling/disabling user accounts ([#17](../issues/17))
+* Implement logic for enabling/disabling user accounts in AD ([#18](../issues/18))
 * Create API for group membership modifications
 2. **Automated Testing**
 * Automated Tests for core use cases
