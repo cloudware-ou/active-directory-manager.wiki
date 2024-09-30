@@ -30,31 +30,31 @@
 ## Scope
 ### Iteration 1
 **1. Product Vision**
-* Develop a clear product vision document
+* Develop a clear product vision document ([#2](../issues/2))
 * Priority: Must-have
 * Estimate: 4 hours
 * Actual: 4 hours
 
 **2. Functional Requirements & Use Cases**
 * High-Level User Stories
-  * Create high-level user stories for core functionalities
+  * Create high-level user stories for core functionalities ([#3](../issues/3))
   * Estimate: 5 hours
   * Actual: 7 hours
 * Use Case Specifications
-  * Write detailed use case descriptions for key API functionalities
+  * Write detailed use case descriptions for key API functionalities ([#4](../issues/4))
   * Estimate: 5 hours
   * Actual: 3 hours
   
 * Priority: Must-have
 
 **3. Non-Functional Requirements**
-* Define non-functional requirements
+* Define non-functional requirements ([#3](../issues/3))
 * Priority: Must-have
 * Estimate: 3 hour
 * Actual: 2 hours
 
 **4. Collaboration Infrastructure**
-* Set up Wiki for documentation and GitLab for issue tracking and task management
+* Set up Wiki for documentation and GitLab for issue tracking and task management ([#1](../issues/1))
 * Link the issue tracker to use cases and functional requirements
 * Priority: Must-have
 * Estimate: 4 hours
@@ -62,7 +62,7 @@
 
 **5. Project Plan**
 * Define project roles, work processes, and communication methods
-* Create and organize tasks in the issue tracker
+* Create and organize tasks in the issue tracker ([#42](../issues/42))
 * Priority: Must-have
 * Estimate: 7 hours
 * Actual: 7 hours
@@ -71,23 +71,23 @@
 ### Iteration 2
 **1. Core API Design**
 * Create REST API for querying user accounts
-  * Design and implement API endpoint for querying AD user accounts
+  * Design and implement API endpoint for querying AD user accounts ([#5](../issues/5))
   * Estimate: 12 hours
 * Implement logic for retrieving user details from AD
-  * Develop backend logic for pulling user details from Active Directory
+  * Develop backend logic for pulling user details from Active Directory ([#6](../issues/6))
   * Estimate: 14 hours
 * Write validation rules for account creation
-  * Validate inputs to ensure valid user account details are processed
+  * Validate inputs to ensure valid user account details are processed ([#9](../issues/9))
   * Estimate: 8 hours
   
 * Priority: Must-have
 
 **2. Application Functionality**
 * Implement REST API for creating user accounts in AD
-  * Design API to create new users in AD
+  * Design API to create new users in AD ([#7](../issues/7))
   * Estimate: 12 hours
 * Implement logic for adding users to AD
-  * Develop logic to execute AD commands for adding users
+  * Develop logic to execute AD commands for adding users ([#8](../issues/8))
   * Estimate: 14 hours
 * Design REST API for updating user details in AD
   * Create the API endpoint for updating user account information
