@@ -1,8 +1,8 @@
 # Use case 1: Create New User Account in Active Directory
 
-**Related User Story:** As an admin, I want to create new user accounts in AD through the REST API so that I can automate account management. (Priority: Must-have)
+**Related User Story:** As a user, I want to create new user accounts in AD through the REST API so that I can automate account management.
 
-**Actors:** Admin
+**Actors:** user
 
 **Preconditions:**
 - The system is connected to Active Directory.
@@ -12,7 +12,7 @@
 
 **Main Flow**
 1. **Initiate Account Creation:**
-   - Admin sends a POST request to the REST API with the new user details.
+   - User sends a POST request to the REST API with the new user details.
    
 2. **Validate Input:**
    - System checks if all required fields are provided and validates the format.
@@ -31,9 +31,9 @@
 
 # Use Case 2: Execute Command on Active Directory
 
-**Related User Story:** As a user, I want the system to execute commands in the correct order to ensure that dependent operations are handled correctly. (Priority: Must-have)
+**Related User Story:** As a user, I want the system to execute commands in the correct order to ensure that dependent operations are handled correctly.
 
-**Actors:** admin, system
+**Actors:** user, system
 
 **Preconditions:**
 - Commands are queued for processing.
@@ -43,7 +43,7 @@
 
 **Main Flow:**
 1. **Submit Command:**
-   - User sends a command request to the API (e.g., creating a new user, updating user details).
+   - User sends a command request to the API.
 
 2. **Validate Command:**
    - System checks the command format.
