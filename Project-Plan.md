@@ -128,9 +128,9 @@
 
 ### Iteration 3
 1. **Complete Core Functionality**
-* Create REST API for resetting passwords in AD
-* Design API for enabling/disabling user accounts
-* Implement logic for enabling/disabling user accounts in AD
+* Create REST API for resetting passwords in AD [#13](../issues/13)
+* Design API for enabling/disabling user accounts [#17](../issues/17)
+* Implement logic for enabling/disabling user accounts in AD [#18](../issues/18)
 * Create API for group membership modifications
 2. **Automated Testing**
 * Automated Tests for core use cases
