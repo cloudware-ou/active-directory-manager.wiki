@@ -73,41 +73,48 @@
 * Create REST API for querying user accounts
   * Design and implement API endpoint for querying AD user accounts ([#5](../issues/5))
   * Estimate: 12 hours
+  * Priority: Should-have
 * Implement logic for retrieving user details from AD
   * Develop backend logic for pulling user details from Active Directory ([#6](../issues/6))
   * Estimate: 14 hours
+  * Priority: Must-have
 * Write validation rules for account creation
   * Validate inputs to ensure valid user account details are processed ([#9](../issues/9))
   * Estimate: 8 hours
+  * Priority: Must-have
   
-* Priority: Must-have
 
 **2. Application Functionality**
 * Implement REST API for creating user accounts in AD
   * Design API to create new users in AD ([#7](../issues/7))
   * Estimate: 12 hours
+  * Priority: Should-have
 * Implement logic for adding users to AD
   * Develop logic to execute AD commands for adding users ([#8](../issues/8))
   * Estimate: 14 hours
+  * Priority: Must-have
 * Design REST API for updating user details in AD
   * Create the API endpoint for updating user account information ([#10](../issues/10))
   * Estimate: 12 hours
+  * Priority: Should-have
 * Implement logic for user detail updates in AD
   * Build logic for updating AD user information and synchronizing changes ([#11](../issues/11), [#12](../issues/12))
   * Estimate: 14 hours
-* Priority: Must-have
+  * Priority: Must-have
 
 **3. Group Management**
 * Design REST API for creating groups in AD
   * Implement API to create groups in AD ([#19](../issues/19))
   * Estimate: 12 hours
+  * Priority: Should-have
 * Implement logic for adding groups to AD
   * Develop PowerShell integration to add groups to AD [#20](../issues/20)
   * Estimate: 12 hours
+  * Priority: Must-have
 * Validation for group creation
   * Add input validation for creating groups in AD
   * Estimate: 8 hours
-* Priority: Should-have
+  * Priority: Must-have
 
 **4. Continuous Integration Setup**
 * Automate build and deployment process, ensuring continuous integration works smoothly
