@@ -24,4 +24,4 @@ This will run predefined tests on the API and PowerShell application, confirming
 **UNLIKE** Expensive existing alternatives.  
 **OUR PRODUCT** Offers an affordable, OpenAPI-based interface, promoting easier integration with other software systems.  
 
-As part of the course Software Project in University of Tartu, our team, mentors and the client have agreed that we would be finishing AT LEAST parts 2 and 3 of the project defined above. Currently, the Rest-API part has a "should-have" priority.
+As part of the course Software Project in University of Tartu, our team, mentors and the client have agreed that we would complete AT LEAST parts 2 and 3 of the project defined above. Currently, the Rest-API part has a "should-have" priority. Ideally, we would like to finish all 3 parts.
