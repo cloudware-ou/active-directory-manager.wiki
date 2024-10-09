@@ -15,7 +15,8 @@
    - User sends a POST request to the REST API with the new user details.
    
 2. **Validate Input:**
-   - System checks if all required fields are provided and validates the format.
+   - System checks if all required fields are provided.
+   - System checks if all required fields have a correct format.
    - If validation is successful, the command is saved to the database.
    - If validation fails, an error message is returned.
 
