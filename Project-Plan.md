@@ -1,6 +1,13 @@
 # Project Plan
 
 ## Project Roles
+**Arkadi**: Project Manager, Communication Lead, Developer
+
+**Nikita**: Developer, Requirements Engineer, Documentation Manager
+
+**Artemi**: Developer, DevOps Engineer
+
+**Alina**: Developer, Tester
 
 ### Iteration 1
 - **Arkadi:**
