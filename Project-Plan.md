@@ -180,91 +180,98 @@
 ### 1. Core API Design
 - **Create REST API for querying user accounts**
   - Design and implement API endpoint for querying Active Directory (AD) user accounts ([#5](../issues/5))
-    - **Estimate:** 12 hours
+    - **Estimate:** 2 hours
+    - **Actual:** 2 hours
     - **Priority:** Should-have
 
 - **Implement logic for retrieving user details from AD**
   - Develop backend logic for pulling user details from Active Directory ([#6](../issues/6))
-    - **Estimate:** 14 hours
+    - **Estimate:** 2 hours
+    - **Actual:** 2 hours
     - **Priority:** Must-have
 
 - **Create REST API endpoint to retrieve the status of command executions**
   - Design and implement API endpoint for checking command execution status ([#29](../issues/29))
-    - **Estimate:** 12 hours
+    - **Estimate:** 3 hours
+    - **Actual:** 2.5 hours
     - **Priority:** Must-have
 
 - **Implement logic to monitor and retrieve command status**
   - Develop logic for monitoring command execution and fetching status ([#30](../issues/30))
-    - **Estimate:** 14 hours
+    - **Estimate:** 1 hour
+    - **Actual:** 1 hour
     - **Priority:** Must-have
 
 ### 2. Application Functionality
 - **Implement REST API for creating user accounts in AD**
   - Design API to create new users in AD ([#7](../issues/7))
-    - **Estimate:** 12 hours
+    - **Estimate:** 2 hours
+    - **Actual:** 1.5 hour
     - **Priority:** Should-have
 
 - **Implement logic for adding users to AD**
   - Develop logic to execute AD commands for adding users ([#8](../issues/8))
-    - **Estimate:** 14 hours
-    - **Priority:** Must-have
-
-- **Design REST API for updating user details in AD**
-  - Create the API endpoint for updating user account information ([#10](../issues/10))
-    - **Estimate:** 12 hours
-    - **Priority:** Should-have
-
-- **Implement logic for user detail updates in AD**
-  - Build logic for updating AD user information and synchronizing changes ([#11](../issues/11), [#12](../issues/12))
-    - **Estimate:** 14 hours
+    - **Estimate:** 2 hours
+    - **Actual:** 2 hours
     - **Priority:** Must-have
 
 ### 3. Command Execution Management
 - **Implement logic to write command execution results to the database**
   - Develop functionality to store command execution results in the PostgreSQL database ([#21](../issues/21))
-    - **Estimate:** 12 hours
+    - **Estimate:** 4 hours
+    - **Actual:** 4 hours
     - **Priority:** Must-have
 
 - **Implement command queuing and ensure execution in the correct order**
   - Develop logic to queue commands and manage execution order ([#22](../issues/22))
-    - **Estimate:** 14 hours
+    - **Estimate:** 2 hours
     - **Priority:** Must-have
 
 - **Set up Docker containers for isolated PowerShell command execution**
   - Configure Docker containers to run PowerShell commands securely ([#25](../issues/25))
-    - **Estimate:** 10 hours
+    - **Estimate:** 3 hours
     - **Priority:** Must-have
 
 - **Configure PostgreSQL database for storing command requests and results**
   - Set up the database schema and connection for command management ([#26](../issues/26))
-    - **Estimate:** 10 hours
+    - **Estimate:** 4 hours
+    - **Actual:** 3 hours
     - **Priority:** Must-have
 
 - **Powershell script for executing commands**
   - Develop PowerShell scripts to execute commands from the API ([#54](../issues/54))
-    - **Estimate:** 12 hours
+    - **Estimate:** 8 hours
+    - **Actual:** 10 hours
     - **Priority:** Must-have
 
 ### 4. Documentation and Testing
 - **Set up Swagger UI for interactive API documentation and testing**
-  - Configure Swagger UI for API documentation and enable testing ([#57](../issues/57))
-    - **Estimate:** 8 hours
+  - Configure Swagger UI for API documentation and enable testing ([#53](../issues/53))
+    - **Estimate:** 1 hour
+    - **Actual:** 2 hours
+    - **Priority:** Must-have
+- **Scope**
+  - Update scope ([#57](../issues/57))
+    - **Estimate:** 2 hour
+    - **Actual:** 4 hours
     - **Priority:** Must-have
 
 - **Release notes and use cases**
   - Prepare release notes and document use cases for the current iteration ([#55](../issues/55), [#56](../issues/56))
-    - **Estimate:** 6 hours
+    - **Estimate:** 9 hours
     - **Priority:** Must-have
 
 ### 5. Continuous Integration Setup
-- Automate build and deployment process, ensuring continuous integration works smoothly
+- Automate build and deployment process, ensuring continuous integration works smoothly ([#52](../issues/52))
 - **Priority:** Must-have
-- **Estimate:** 5 hours
+- **Estimate:** 30 minutes
+- **Actual:** 1 hour
 
 ### 6. UI Wireframes/Examples
 - Create detailed input-output examples for key API endpoints
 - **Priority:** Should-have
 - **Estimate:** 5 hours
+
 
 ## Iteration 3
 
@@ -293,6 +300,16 @@
   - Create the API endpoint to delete groups from AD ([#33](../issues/33))
     - **Estimate:** 10 hours
     - **Priority:** Should-have
+
+- **Design REST API for updating user details in AD**
+  - Create the API endpoint for updating user account information ([#10](../issues/10))
+    - **Estimate:** 12 hours
+    - **Priority:** Should-have
+
+- **Implement logic for user detail updates in AD**
+  - Build logic for updating AD user information and synchronizing changes ([#11](../issues/11), [#12](../issues/12))
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
 
 - **Design REST API endpoint to list members of a group**
   - Create the API endpoint to retrieve members of a specific group ([#35](../issues/35))
