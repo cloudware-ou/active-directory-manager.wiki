@@ -233,7 +233,7 @@
     - **Priority:** Must-have
 
 - **Configure PostgreSQL database for storing command requests and results**
-  - Set up the database schema and connection for command management ([#26](../issues/26))
+  - Set up the database schema and connection for command management ([#26](../issues/26), [#24](../issues/24))
     - **Estimate:** 4 hours
     - **Actual:** 3 hours
     - **Priority:** Must-have
