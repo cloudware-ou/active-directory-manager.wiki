@@ -178,99 +178,293 @@
 ## Iteration 2
 
 ### 1. Core API Design
-- Create REST API for querying user accounts
-  - Design and implement API endpoint for querying AD user accounts ([#5](../issues/5))
-  - **Estimate:** 12 hours
-  - **Priority:** Should-have
+- **Create REST API for querying user accounts**
+  - Design and implement API endpoint for querying Active Directory (AD) user accounts ([#5](../issues/5))
+    - **Estimate:** 12 hours
+    - **Priority:** Should-have
 
-- Implement logic for retrieving user details from AD
+- **Implement logic for retrieving user details from AD**
   - Develop backend logic for pulling user details from Active Directory ([#6](../issues/6))
-  - **Estimate:** 14 hours
-  - **Priority:** Must-have
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
 
-- Write validation rules for account creation 
-  - Validate inputs to ensure valid user account details are processed ([#9](../issues/9))
-  - **Estimate:** 8 hours
-  - **Priority:** Must-have
+- **Create REST API endpoint to retrieve the status of command executions**
+  - Design and implement API endpoint for checking command execution status ([#29](../issues/29))
+    - **Estimate:** 12 hours
+    - **Priority:** Must-have
+
+- **Implement logic to monitor and retrieve command status**
+  - Develop logic for monitoring command execution and fetching status ([#30](../issues/30))
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
 
 ### 2. Application Functionality
-- Implement REST API for creating user accounts in AD
+- **Implement REST API for creating user accounts in AD**
   - Design API to create new users in AD ([#7](../issues/7))
-  - **Estimate:** 12 hours
-  - **Priority:** Should-have
+    - **Estimate:** 12 hours
+    - **Priority:** Should-have
 
-- Implement logic for adding users to AD
+- **Implement logic for adding users to AD**
   - Develop logic to execute AD commands for adding users ([#8](../issues/8))
-  - **Estimate:** 14 hours
-  - **Priority:** Must-have
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
 
-- Design REST API for updating user details in AD
+- **Design REST API for updating user details in AD**
   - Create the API endpoint for updating user account information ([#10](../issues/10))
-  - **Estimate:** 12 hours
-  - **Priority:** Should-have
+    - **Estimate:** 12 hours
+    - **Priority:** Should-have
 
-- Implement logic for user detail updates in AD
-  - Build logic for updating AD user information and synchronizing changes ([#11](../issues/11, [#12](../issues/12))
-  - **Estimate:** 14 hours
-  - **Priority:** Must-have
+- **Implement logic for user detail updates in AD**
+  - Build logic for updating AD user information and synchronizing changes ([#11](../issues/11), [#12](../issues/12))
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
 
-### 3. Group Management
-- Design REST API for creating groups in AD
-  - Implement API to create groups in AD ([#19](../issues/19))
-  - **Estimate:** 12 hours
-  - **Priority:** Should-have
+### 3. Command Execution Management
+- **Implement logic to write command execution results to the database**
+  - Develop functionality to store command execution results in the PostgreSQL database ([#21](../issues/21))
+    - **Estimate:** 12 hours
+    - **Priority:** Must-have
 
-- Implement logic for adding groups to AD
-  - Develop PowerShell integration to add groups to AD ([#20](../issues/20))
-  - **Estimate:** 12 hours
-  - **Priority:** Must-have
+- **Implement command queuing and ensure execution in the correct order**
+  - Develop logic to queue commands and manage execution order ([#22](../issues/22))
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
 
-- Validation for group creation
-  - Add input validation for creating groups in AD 
-  - **Estimate:** 8 hours
-  - **Priority:** Must-have
+- **Set up Docker containers for isolated PowerShell command execution**
+  - Configure Docker containers to run PowerShell commands securely ([#25](../issues/25))
+    - **Estimate:** 10 hours
+    - **Priority:** Must-have
 
-### 4. Continuous Integration Setup
+- **Configure PostgreSQL database for storing command requests and results**
+  - Set up the database schema and connection for command management ([#26](../issues/26))
+    - **Estimate:** 10 hours
+    - **Priority:** Must-have
+
+- **Powershell script for executing commands**
+  - Develop PowerShell scripts to execute commands from the API ([#54](../issues/54))
+    - **Estimate:** 12 hours
+    - **Priority:** Must-have
+
+### 4. Documentation and Testing
+- **Set up Swagger UI for interactive API documentation and testing**
+  - Configure Swagger UI for API documentation and enable testing ([#57](../issues/57))
+    - **Estimate:** 8 hours
+    - **Priority:** Must-have
+
+- **Release notes and use cases**
+  - Prepare release notes and document use cases for the current iteration ([#55](../issues/55), [#56](../issues/56))
+    - **Estimate:** 6 hours
+    - **Priority:** Must-have
+
+### 5. Continuous Integration Setup
 - Automate build and deployment process, ensuring continuous integration works smoothly
 - **Priority:** Must-have
 - **Estimate:** 5 hours
 
-### 5. UI Wireframes/Examples
+### 6. UI Wireframes/Examples
 - Create detailed input-output examples for key API endpoints
 - **Priority:** Should-have
 - **Estimate:** 5 hours
 
-### 6. Database Design & Integration
-- Design database schema to support AD command storage ([#26](../issues/26))
-- Implement basic CRUD operations in the database 
-- **Estimate:** 15 hours
-- **Priority:** Must-have
-
----
-
 ## Iteration 3
 
-### Complete Core Functionality
-- **Task:** Create REST API for resetting passwords in AD 
-- **Task:** Design API for enabling/disabling user accounts 
-- **Task:** Implement logic for enabling/disabling user accounts in AD 
-- **Task:** Create API for group membership modifications 
+### 1. Core API Design
+- **Design REST API endpoint for deleting user accounts**
+  - Create the API endpoint to delete user accounts from Active Directory (AD) ([#14](../issues/14))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
 
-### Automated Testing
-- **Task:** Automated Tests for core use cases
-- **Task:** Build testing framework for API and PowerShell execution 
+- **Design REST API endpoint to enable/disable user accounts in AD**
+  - Create the API endpoint to enable or disable user accounts in AD ([#17](../issues/17))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
 
----
+- **Design REST API endpoint to reset user passwords in AD**
+  - Create the API endpoint for resetting user passwords ([#13](../issues/13))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+- **Design REST API endpoint for updating group details in AD**
+  - Create the API endpoint to update group information ([#31](../issues/31))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+- **Design REST API endpoint for deleting groups in AD**
+  - Create the API endpoint to delete groups from AD ([#33](../issues/33))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+- **Design REST API endpoint to list members of a group**
+  - Create the API endpoint to retrieve members of a specific group ([#35](../issues/35))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+- **Design REST API endpoint to search for users by attributes**
+  - Create the API endpoint for searching users based on specific attributes ([#40](../issues/40))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+- **Design REST API endpoint for creating groups in AD**
+  - Create the API endpoint to create new groups in AD ([#xx](../issues/xx))  // Placeholder for the issue number
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+### 2. Application Functionality
+- **Implement logic for deleting a user from AD**
+  - Develop the backend logic to delete user accounts from AD ([#15](../issues/15))
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
+
+- **Implement logic for password reset in AD**
+  - Develop the logic to handle password reset requests for users in AD ([#16](../issues/16))
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
+
+- **Implement logic for enabling/disabling accounts in AD**
+  - Develop the logic to enable or disable user accounts in AD ([#18](../issues/18))
+    - **Estimate:** 14 hours
+    - **Priority:** Should-have
+
+- **Implement logic for updating group information in AD**
+  - Develop the logic to update group details in AD ([#32](../issues/32))
+    - **Estimate:** 14 hours
+    - **Priority:** Should-have
+
+- **Implement logic for removing groups from AD**
+  - Develop the logic to delete groups from AD ([#34](../issues/34))
+    - **Estimate:** 14 hours
+    - **Priority:** Should-have
+
+- **Implement logic to retrieve group members from AD**
+  - Develop the logic to list members of a specific group in AD ([#36](../issues/36))
+    - **Estimate:** 14 hours
+    - **Priority:** Should-have
+
+- **Implement logic to perform user search based on attributes in AD**
+  - Develop the logic to search users by specified attributes in AD ([#41](../issues/41))
+    - **Estimate:** 14 hours
+    - **Priority:** Should-have
+
+- **Implement logic to update user information in AD**
+  - Develop the logic to update user details in AD ([#11](../issues/11))
+    - **Estimate:** 14 hours
+    - **Priority:** Must-have
+
+- **Implement logic for adding new groups to AD**
+  - Develop the logic to add new groups to AD ([#20](../issues/20))
+    - **Estimate:** 14 hours
+    - **Priority:** Should-have
+
+### 3. Validation and Error Handling
+- **Implement input validation for AD commands before execution**
+  - Develop input validation logic for commands executed in AD ([#37](../issues/37))
+    - **Estimate:** 10 hours
+    - **Priority:** Must-have
+
+- **Implement error handling and logging for command execution**
+  - Develop error handling and logging mechanisms for command executions ([#23](../issues/23))
+    - **Estimate:** 10 hours
+    - **Priority:** Must-have
+
+- **Implement logic to update command status after execution in AD**
+  - Develop logic to update the status of commands post-execution ([#24](../issues/24))
+    - **Estimate:** 10 hours
+    - **Priority:** Must-have
+
+- **Implement logic for prioritizing urgent commands**
+  - Develop logic to handle and prioritize urgent command requests ([#38](../issues/38))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+
+- **Write validation rules for user account creation**
+  - Develop validation rules to ensure correct user account creation ([#9](../issues/9))
+    - **Estimate:** 8 hours
+    - **Priority:** Must-have
+
+- **Create validation rules for updating user details**
+  - Develop validation rules for updating user information ([#12](../issues/12))
+    - **Estimate:** 8 hours
+    - **Priority:** Must-have
+
 
 ## Iteration 4
 
-### Final Functionality & Bug Fixes
-- **Task:** Implement final changes from customer feedback
-- **Task:** Resolve critical and high-priority bugs 
+### 1. Core API Design
+- **Create REST API endpoint for assigning roles to users**
+  - Create the API endpoint to assign roles to users in Active Directory (AD) ([#43](../issues/43))
+    - **Estimate:** 10 hours
+    - **Priority:** Could-have
 
-### Testing & Verification
-- **Task:** Internal acceptance testing
-- **Task:** Non-functional requirements verification (e.g., performance, usability)
-- **Task:** Stress-test the application for performance 
+- **Create REST API endpoint for revoking roles from users**
+  - Create the API endpoint to revoke roles from users in AD ([#45](../issues/45))
+    - **Estimate:** 10 hours
+    - **Priority:** Could-have
+
+- **Create REST API endpoint for querying role assignments**
+  - Create the API endpoint to retrieve role assignments for users in AD ([#47](../issues/47))
+    - **Estimate:** 10 hours
+    - **Priority:** Could-have
+
+- **Design REST API endpoint for adding/removing users from groups in AD**
+  - Create the API endpoint to manage group memberships for users in AD ([#49](../issues/49))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+### 2. Application Functionality
+- **Implement logic to assign roles to users in AD**
+  - Develop the backend logic to assign roles to users in AD ([#44](../issues/44))
+    - **Estimate:** 14 hours
+    - **Priority:** Could-have
+
+- **Implement logic to remove roles from users in AD**
+  - Develop the logic to revoke roles from users in AD ([#46](../issues/46))
+    - **Estimate:** 14 hours
+    - **Priority:** Could-have
+
+- **Implement logic to retrieve role assignments from AD**
+  - Develop the logic to query role assignments for users in AD ([#48](../issues/48))
+    - **Estimate:** 14 hours
+    - **Priority:** Could-have
+
+- **Implement logic to modify group memberships in AD**
+  - Develop the logic to add or remove users from groups in AD ([#49](../issues/49))
+    - **Estimate:** 14 hours
+    - **Priority:** Should-have
+
+### 3. Automated Testing
+- **Automate tests for core use cases**
+  - Develop automated tests for core use cases to ensure system reliability ([#28](../issues/28))
+    - **Estimate:** 12 hours
+    - **Priority:** Should-have
+
+### 4. Continuous Integration
+- **Set up Continuous Integration (CI) environment**
+  - Establish a CI environment to monitor version control, build the application, run automated tests, and deploy as necessary.
+    - **Estimate:** 10 hours
+    - **Priority:** Must-have
+
+### 5. Internal Acceptance Testing
+- **Conduct internal acceptance testing**
+  - Perform manual verification of core functionalities and document test cases in the Wiki.
+    - **Estimate:** 8 hours
+    - **Priority:** Must-have
+
+### 6. Non-Functional Requirements Verification
+- **Verify non-functional requirements**
+  - Document verification processes for performance and usability requirements.
+    - **Estimate:** 8 hours
+    - **Priority:** Must-have
+
+### 7. Customer Feedback
+- **Gather and analyze customer feedback**
+  - Interact with the customer to gather feedback and assess application performance.
+    - **Estimate:** 4 hours
+    - **Priority:** Must-have
+
+
+
+
+
 
 
