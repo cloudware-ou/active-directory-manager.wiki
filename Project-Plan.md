@@ -129,5 +129,143 @@
   - Use direct interviews after each iteration to gather insights from the customer.
   - Establish a feedback loop where insights are documented and discussed in team meetings for iterative improvement.
 
+# Project Scope
+
+## Iteration 1
+
+### 1. Product Vision
+- **Task:** Develop a clear product vision document 
+- **Priority:** Must-have
+- **Estimate:** 4 hours
+- **Actual:** 4 hours
+
+### 2. Functional Requirements & Use Cases
+
+#### High-Level User Stories
+- **Task:** Create high-level user stories for core functionalities 
+- **Priority:** Must-have
+- **Estimate:** 5 hours
+- **Actual:** 7 hours
+
+#### Use Case Specifications
+- **Task:** Write detailed use case descriptions for key API functionalities 
+- **Priority:** Must-have
+- **Estimate:** 5 hours
+- **Actual:** 3 hours
+
+### 3. Non-Functional Requirements
+- **Task:** Define non-functional requirements 
+- **Priority:** Must-have
+- **Estimate:** 3 hours
+- **Actual:** 2 hours
+
+### 4. Collaboration Infrastructure
+- **Task:** Set up Wiki for documentation and GitLab for issue tracking and task management
+  - Link the issue tracker to use cases and functional requirements
+- **Priority:** Must-have
+- **Estimate:** 4 hours
+- **Actual:** 4 hours
+
+### 5. Project Plan
+- **Task:** Define project roles, work processes, and communication methods
+  - Create and organize tasks in the issue tracker 
+- **Priority:** Must-have
+- **Estimate:** 7 hours
+- **Actual:** 7 hours
+
+---
+
+## Iteration 2
+
+### 1. Core API Design
+- **Task:** Create REST API for querying user accounts
+  - **Subtask:** Design and implement API endpoint for querying AD user accounts 
+  - **Estimate:** 12 hours
+  - **Priority:** Should-have
+
+- **Task:** Implement logic for retrieving user details from AD
+  - **Estimate:** 14 hours
+  - **Priority:** Must-have
+
+- **Task:** Write validation rules for account creation
+  - **Estimate:** 8 hours
+  - **Priority:** Must-have
+
+### 2. Application Functionality
+- **Task:** Implement REST API for creating user accounts in AD
+  - **Subtask:** Design API to create new users in AD 
+  - **Estimate:** 12 hours
+  - **Priority:** Should-have
+
+- **Task:** Implement logic for adding users to AD
+  - **Estimate:** 14 hours
+  - **Priority:** Must-have
+
+- **Task:** Design REST API for updating user details in AD
+  - **Subtask:** Create the API endpoint for updating user account information 
+  - **Estimate:** 12 hours
+  - **Priority:** Should-have
+
+- **Task:** Implement logic for user detail updates in AD
+  - **Estimate:** 14 hours
+  - **Priority:** Must-have
+
+### 3. Group Management
+- **Task:** Design REST API for creating groups in AD
+  - **Subtask:** Implement API to create groups in AD 
+  - **Estimate:** 12 hours
+  - **Priority:** Should-have
+
+- **Task:** Implement logic for adding groups to AD
+  - **Estimate:** 12 hours
+  - **Priority:** Must-have
+
+- **Task:** Validation for group creation
+  - **Subtask:** Add input validation for creating groups in AD 
+  - **Estimate:** 8 hours
+  - **Priority:** Must-have
+
+### 4. Continuous Integration Setup
+- **Task:** Automate build and deployment process, ensuring continuous integration works smoothly
+- **Priority:** Must-have
+- **Estimate:** 5 hours
+
+### 5. UI Wireframes/Examples
+- **Task:** Create detailed input-output examples for key API endpoints
+- **Priority:** Should-have
+- **Estimate:** 5 hours
+
+### 6. Database Design & Integration
+- **Task:** Design database schema to support AD command storage 
+  - **Subtask:** Implement basic CRUD operations in the database 
+  - **Estimate:** 15 hours
+  - **Priority:** Must-have
+
+---
+
+## Iteration 3
+
+### Complete Core Functionality
+- **Task:** Create REST API for resetting passwords in AD 
+- **Task:** Design API for enabling/disabling user accounts 
+- **Task:** Implement logic for enabling/disabling user accounts in AD 
+- **Task:** Create API for group membership modifications 
+
+### Automated Testing
+- **Task:** Automated Tests for core use cases
+- **Task:** Build testing framework for API and PowerShell execution 
+
+---
+
+## Iteration 4
+
+### Final Functionality & Bug Fixes
+- **Task:** Implement final changes from customer feedback
+- **Task:** Resolve critical and high-priority bugs 
+
+### Testing & Verification
+- **Task:** Internal acceptance testing
+- **Task:** Non-functional requirements verification (e.g., performance, usability)
+- **Task:** Stress-test the application for performance 
 
 
