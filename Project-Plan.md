@@ -134,7 +134,7 @@
 ## Iteration 1
 
 ### 1. Product Vision
-- **Task:** Develop a clear product vision document 
+- Develop a clear product vision document (See [#2](../issues/2)
 - **Priority:** Must-have
 - **Estimate:** 4 hours
 - **Actual:** 4 hours
@@ -142,33 +142,33 @@
 ### 2. Functional Requirements & Use Cases
 
 #### High-Level User Stories
-- **Task:** Create high-level user stories for core functionalities 
+- Create high-level user stories for core functionalities (See [#3](../issues/3)
 - **Priority:** Must-have
 - **Estimate:** 5 hours
 - **Actual:** 7 hours
 
 #### Use Case Specifications
-- **Task:** Write detailed use case descriptions for key API functionalities 
+- Write detailed use case descriptions for key API functionalities (See [#4](../issues/4)
 - **Priority:** Must-have
 - **Estimate:** 5 hours
 - **Actual:** 3 hours
 
 ### 3. Non-Functional Requirements
-- **Task:** Define non-functional requirements 
+- Define non-functional requirements (See [#3](../issues/3)
 - **Priority:** Must-have
 - **Estimate:** 3 hours
 - **Actual:** 2 hours
 
 ### 4. Collaboration Infrastructure
-- **Task:** Set up Wiki for documentation and GitLab for issue tracking and task management
-  - Link the issue tracker to use cases and functional requirements
+- Set up Wiki for documentation and GitLab for issue tracking and task management (See [#1](../issues/1)
+- Link the issue tracker to use cases and functional requirements
 - **Priority:** Must-have
 - **Estimate:** 4 hours
 - **Actual:** 4 hours
 
 ### 5. Project Plan
-- **Task:** Define project roles, work processes, and communication methods
-  - Create and organize tasks in the issue tracker 
+- Define project roles, work processes, and communication methods 
+- Create and organize tasks in the issue tracker (See [#42](../issues/42)
 - **Priority:** Must-have
 - **Estimate:** 7 hours
 - **Actual:** 7 hours
@@ -178,66 +178,71 @@
 ## Iteration 2
 
 ### 1. Core API Design
-- **Task:** Create REST API for querying user accounts
-  - **Subtask:** Design and implement API endpoint for querying AD user accounts 
+- Create REST API for querying user accounts
+  - Design and implement API endpoint for querying AD user accounts (See [#5](../issues/5)
   - **Estimate:** 12 hours
   - **Priority:** Should-have
 
-- **Task:** Implement logic for retrieving user details from AD
+- Implement logic for retrieving user details from AD
+  - Develop backend logic for pulling user details from Active Directory (See [#6](../issues/6)
   - **Estimate:** 14 hours
   - **Priority:** Must-have
 
-- **Task:** Write validation rules for account creation
+- Write validation rules for account creation 
+  - Validate inputs to ensure valid user account details are processed (See [#9](../issues/9)
   - **Estimate:** 8 hours
   - **Priority:** Must-have
 
 ### 2. Application Functionality
-- **Task:** Implement REST API for creating user accounts in AD
-  - **Subtask:** Design API to create new users in AD 
+- Implement REST API for creating user accounts in AD
+  - Design API to create new users in AD (See [#7](../issues/7)
   - **Estimate:** 12 hours
   - **Priority:** Should-have
 
-- **Task:** Implement logic for adding users to AD
+- Implement logic for adding users to AD
+  - Develop logic to execute AD commands for adding users (See [#8](../issues/8)
   - **Estimate:** 14 hours
   - **Priority:** Must-have
 
 - **Task:** Design REST API for updating user details in AD
-  - **Subtask:** Create the API endpoint for updating user account information 
+  - Create the API endpoint for updating user account information (See [#10](../issues/10)
   - **Estimate:** 12 hours
   - **Priority:** Should-have
 
 - **Task:** Implement logic for user detail updates in AD
+  - Build logic for updating AD user information and synchronizing changes (See [#11](../issues/11, [#12](../issues/12)
   - **Estimate:** 14 hours
   - **Priority:** Must-have
 
 ### 3. Group Management
-- **Task:** Design REST API for creating groups in AD
-  - **Subtask:** Implement API to create groups in AD 
+- Design REST API for creating groups in AD
+  - Implement API to create groups in AD (See [#19](../issues/19)
   - **Estimate:** 12 hours
   - **Priority:** Should-have
 
 - **Task:** Implement logic for adding groups to AD
+  - Develop PowerShell integration to add groups to AD (See [#20](../issues/20)
   - **Estimate:** 12 hours
   - **Priority:** Must-have
 
 - **Task:** Validation for group creation
-  - **Subtask:** Add input validation for creating groups in AD 
+  - Add input validation for creating groups in AD 
   - **Estimate:** 8 hours
   - **Priority:** Must-have
 
 ### 4. Continuous Integration Setup
-- **Task:** Automate build and deployment process, ensuring continuous integration works smoothly
+- Automate build and deployment process, ensuring continuous integration works smoothly
 - **Priority:** Must-have
 - **Estimate:** 5 hours
 
 ### 5. UI Wireframes/Examples
-- **Task:** Create detailed input-output examples for key API endpoints
+- Create detailed input-output examples for key API endpoints
 - **Priority:** Should-have
 - **Estimate:** 5 hours
 
 ### 6. Database Design & Integration
-- **Task:** Design database schema to support AD command storage 
-  - **Subtask:** Implement basic CRUD operations in the database 
+- Design database schema to support AD command storage (See [#26](../issues/26)
+  - Implement basic CRUD operations in the database 
   - **Estimate:** 15 hours
   - **Priority:** Must-have
 
