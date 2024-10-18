@@ -322,7 +322,7 @@
     - **Priority:** Should-have
 
 - **Design REST API endpoint for creating groups in AD**
-  - Create the API endpoint to create new groups in AD ([#xx](../issues/xx))  // Placeholder for the issue number
+  - Create the API endpoint to create new groups in AD ([#19](../issues/19))
     - **Estimate:** 10 hours
     - **Priority:** Should-have
 
