@@ -195,7 +195,7 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 
 ### Main Flow:
 1. **Initiate Password Reset Request:**
-   - User sends a POST request to the REST API with the user ID and the new password.
+   - User sends a `POST` request to the REST API with the user ID and the new password.
 
 2. **Validate Input:**
    - System checks if the user exists in AD.
@@ -213,3 +213,39 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 ### Alternate Flows:
 - **Invalid Password Format or User Not Found:**
    - If the password format is invalid or the user does not exist, the system returns an error message specifying the issue.
+
+---
+
+# Use Case 7: Create New Group in Active Directory
+### Related User Story: 
+As a user, I want to create new groups in AD through the REST API to organize users efficiently.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to create groups.
+
+### Postconditions:
+- A new group is created in Active Directory.
+
+### Main Flow:
+1. **Initiate Group Creation Request:**
+   - User sends a `POST` request to the REST API with the new group details.
+
+2. **Validate Input:**
+   - System checks if all required fields are provided and valid.
+   - If validation fails, an error message is returned.
+
+3. **Create Group in AD:**
+   - The system retrieves the group creation command from the database and creates the group in AD.
+   - AD confirms group creation.
+
+4. **Return Confirmation:**
+   - The system saves the result back to the database.
+   - A success response with the group details is returned to the user.
+
+### Alternate Flows:
+- **Invalid Input:**
+   - If the input is invalid, the system returns an error message specifying the issue.
