@@ -171,7 +171,7 @@
    - The system saves the delete result back to the database.
    - A success response is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 - **User Not Found:**
    - If the user account does not exist, the system returns an error message specifying the issue.
 
