@@ -12,21 +12,21 @@
 - A new user account is created in Active Directory.
 
 **Main Flow**
-1. Initiate Account Creation:
-   - User sends a POST request to the REST API with the new user details.
+1. **Initiate Account Creation:**
+   - User sends a `POST` request to the REST API with the new user details.
    
-2. Validate Input:
+2. **Validate Input:**
    - System checks if all required fields are provided.
    - System checks if all required fields have a correct format.
    - If validation is successful, the command is saved to the database.
    - If validation fails, an error message is returned.
 
-3. Create User Account:
+3. **Create User Account:**
    - System retrieves the command from the database and executes it in AD to create the user account.
    - System confirms creation and returns a success response with the new user ID and saves the result back to the database.
 
 **Alternate Flows**
-- Invalid Input:
+- **Invalid Input:**
   - If the input is invalid, the system returns an error message specifying the issues.
 
 ---
@@ -46,7 +46,7 @@
 - The command is executed successfully.
 
 **Main Flow:**
-1. Submit Command:
+1. **Submit Command:**
    - User sends a command request to the API.
 
 2. **Validate Command:**
@@ -63,7 +63,6 @@
 **Alternate Flows:**
 - **Command Validation Failure:**
   - If the command is invalid, the system returns an error message detailing the issue.
-
 - **Execution Error:**
   - If an error occurs during execution, the system logs the error and returns an appropriate error message to the user.
 
@@ -71,19 +70,19 @@
 
 # Use Case 3: Query User Accounts in Active Directory
 
-### Related User Story: As a user, I want to query user accounts in AD so that I can retrieve user details.
+**Related User Story:** As a user, I want to query user accounts in AD so that I can retrieve user details.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to access user account details.
 
-### Postconditions:
+**Postconditions:**
 - User account details are retrieved and returned to the user.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Query Request:**
    - User sends a `GET` request to the REST API, specifying the search criteria.
 
@@ -99,7 +98,7 @@
    - The system saves the result back to the database.
    - A success response with the user details is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 - **Invalid Search Criteria:**
   - If the search criteria are invalid, the system returns an error message specifying the issue.
 
@@ -107,19 +106,19 @@
 
 # Use Case 4: Update User Account in Active Directory
 
-### Related User Story: As a user, I want to update user account information in AD to keep user details current.
+**Related User Story:** As a user, I want to update user account information in AD to keep user details current.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to update user account information.
 
-### Postconditions:
+**Postconditions:**
 - User account information is updated in Active Directory.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Update Request:**
    - User sends a `PUT` request to the REST API with updated user account details.
 
@@ -136,7 +135,7 @@
    - The system saves the update result back to the database.
    - A success response with the updated details is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 - **Invalid Input:**
    - If the input is invalid or the user does not exist, the system returns an error message specifying the issue.
 
@@ -144,19 +143,19 @@
 
 # Use Case 5: Delete User Account in Active Directory
 
-### Related User Story: As a user, I want to delete user accounts in AD through the REST API to remove outdated accounts.
+**Related User Story:** As a user, I want to delete user accounts in AD through the REST API to remove outdated accounts.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to delete accounts.
 
-### Postconditions:
+**Postconditions:**
 - The user account is deleted from Active Directory.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Delete Request:**
    - User sends a `DELETE` request to the REST API with the user ID or account details to be deleted.
 
@@ -180,20 +179,19 @@
 
 # Use Case 6: Reset User Password in Active Directory
 
-### Related User Story: 
-As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
+**Related User Story:** As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to reset passwords.
 
-### Postconditions:
+**Postconditions:**
 - The user password is reset in Active Directory.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Password Reset Request:**
    - User sends a `POST` request to the REST API with the user ID and the new password.
 
@@ -210,7 +208,7 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
    - The system saves the reset result back to the database.
    - A success response is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 - **Invalid Password Format or User Not Found:**
    - If the password format is invalid or the user does not exist, the system returns an error message specifying the issue.
 
@@ -218,20 +216,19 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 
 # Use Case 7: Create New Group in Active Directory
 
-### Related User Story: 
-As a user, I want to create new groups in AD through the REST API to organize users efficiently.
+**Related User Story:** As a user, I want to create new groups in AD through the REST API to organize users efficiently.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to create groups.
 
-### Postconditions:
+**Postconditions:**
 - A new group is created in Active Directory.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Group Creation Request:**
    - User sends a `POST` request to the REST API with the new group details.
 
@@ -247,7 +244,7 @@ As a user, I want to create new groups in AD through the REST API to organize us
    - The system saves the result back to the database.
    - A success response with the group details is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 - **Invalid Input:**
    - If the input is invalid, the system returns an error message specifying the issue.
 
@@ -255,20 +252,19 @@ As a user, I want to create new groups in AD through the REST API to organize us
 
 # Use Case 8: Disable or Enable User Account in Active Directory
 
-###Related User Story: 
-As a user, I want to enable or disable user accounts in AD using the REST API to manage user access.
+**Related User Story:** As a user, I want to enable or disable user accounts in AD using the REST API to manage user access.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to enable or disable accounts.
 
-### Postconditions:
+**Postconditions:**
 - The user account is enabled or disabled in Active Directory.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Enable/Disable Request:**
    - User sends a `PUT` request to the REST API with the user ID and the desired action (enable/disable).
 
@@ -284,7 +280,7 @@ As a user, I want to enable or disable user accounts in AD using the REST API to
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 - **User Not Found:**
    - If the user does not exist, the system returns an error message.
 
@@ -292,20 +288,19 @@ As a user, I want to enable or disable user accounts in AD using the REST API to
 
 # Use Case 9: Add or Remove Users from Groups in Active Directory
 
-### Related User Story: 
-As a user, I want to add or remove users from groups in AD via the REST API to manage group memberships.
+**Related User Story:** As a user, I want to add or remove users from groups in AD via the REST API to manage group memberships.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to modify group memberships.
 
-### Postconditions:
+**Postconditions:**
 - The user is added to or removed from the specified group in Active Directory.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Group Membership Change Request:**
    - User sends a `POST` or `DELETE` request to the REST API with the user ID and group ID.
 
@@ -321,7 +316,7 @@ As a user, I want to add or remove users from groups in AD via the REST API to m
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 - **User or Group Not Found:**
    - If the user or group does not exist, the system returns an error message.
 
@@ -329,20 +324,19 @@ As a user, I want to add or remove users from groups in AD via the REST API to m
 
 # Use Case 10: Assign Roles to Users in Active Directory
 
-### Related User Story: 
-As a user, I want to assign roles to users in AD via the REST API to manage their access rights.
+**Related User Story:** As a user, I want to assign roles to users in AD via the REST API to manage their access rights.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to assign roles.
 
-### Postconditions:
+**Postconditions:**
 - The role is assigned to the user in Active Directory.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Role Assignment Request:**
    - User sends a `POST` request to the REST API with the user ID and the role to be assigned.
 
@@ -358,7 +352,7 @@ As a user, I want to assign roles to users in AD via the REST API to manage thei
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 -  **User or Role Not Found:**
    - If the user or role does not exist, the system returns an error message.
 
@@ -366,20 +360,19 @@ As a user, I want to assign roles to users in AD via the REST API to manage thei
 
 # Use Case 11: Query Role Assignments in Active Directory
 
-### Related User Story: 
-As a user, I want to query role assignments in AD via the REST API to audit user permissions.
+**Related User Story:** As a user, I want to query role assignments in AD via the REST API to audit user permissions.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to query role assignments.
 
-### Postconditions:
+**Postconditions:**
 - Role assignment information is retrieved and returned to the user.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Query Request:**
    - User sends a `GET` request to the REST API with search criteria (e.g., user ID, role).
 
@@ -396,7 +389,7 @@ As a user, I want to query role assignments in AD via the REST API to audit user
    - A success response with the role assignment details is returned to the user.
 
 
-### Alternate Flows:
+**Alternate Flows:**
 - **Invalid Search Criteria:**
    - If the search criteria are invalid, the system returns an error message specifying the issue.
 
@@ -404,20 +397,19 @@ As a user, I want to query role assignments in AD via the REST API to audit user
 
 # Use Case 12: View Command Execution Status
 
-### Related User Story: 
-As a user, I want to view the status of command execution in AD to monitor task completion.
+**Related User Story:** As a user, I want to view the status of command execution in AD to monitor task completion.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to view command statuses.
 
-## Postconditions:
+**Postconditions:**
 - The status of the command execution is displayed to the user.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Status Query Request:**
    - User sends a `GET` request to the REST API with the command ID.
 
@@ -432,7 +424,7 @@ As a user, I want to view the status of command execution in AD to monitor task 
    - A success response with the command status is returned to the user.
 
 
-### Alternate Flows:
+**Alternate Flows:**
 - **Command Not Found:**
    - If the command ID does not exist, the system returns an error message specifying the issue.
 
@@ -441,20 +433,19 @@ As a user, I want to view the status of command execution in AD to monitor task 
 
 # Use Case 13: Reset User Password in Active Directory
 
-### Related User Story: 
-As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
+**Related User Story:** As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
 
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to reset passwords.
 
-### Postconditions:
+**Postconditions:**
 - The user’s password is reset in Active Directory.
 
-### Main Flow:
+**Main Flow:**
 1. **Initiate Password Reset Request:**
    - User sends a `PUT` request to the REST API with the user ID and the new password.
 
@@ -470,7 +461,7 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
-### Alternate Flows:
+**Alternate Flows:**
 - **User Not Found or Invalid Password:**
    - If the user does not exist or the password fails validation, an error message is returned.
 
@@ -491,23 +482,23 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 - A new group is created in Active Directory.
 
 **Main Flow:**
-1. Initiate Group Creation Request:
+1. **Initiate Group Creation Request:**
    - User sends a `POST` request to the REST API with the group details (e.g., group name, description).
 
-2. Validate Input:
+2. **Validate Input:**
    - System checks if all required fields are provided and if the group name is unique.
    - If validation fails, an error message is returned.
 
-3. Create Group:
+3. **Create Group:**
    - The system retrieves the command from the database and creates the group in AD.
    - AD confirms the group creation.
 
-4. Return Confirmation:
+4. **Return Confirmation:**
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
 **Alternate Flows:**
-- Invalid Input or Duplicate Group Name:
+- **Invalid Input or Duplicate Group Name:**
    - If the group name already exists or the input is invalid, an error message is returned.
 
 ---
@@ -527,23 +518,23 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 - The group is deleted from Active Directory.
 
 **Main Flow:**
-1. Initiate Group Deletion Request:
+1. **Initiate Group Deletion Request:**
    - User sends a `DELETE` request to the REST API with the group ID.
 
-2. Validate Input:
+2. **Validate Input:**
    - System checks if the group exists in AD.
    - If the group does not exist, an error message is returned.
 
-3. Delete Group:
+3. **Delete Group:**
    - The system retrieves the deletion command from the database and deletes the group in AD.
    - AD confirms the deletion.
 
-4. Return Confirmation:
+4. **Return Confirmation:**
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
 **Alternate Flows:**
-- Group Not Found:
+- **Group Not Found:**
    - If the group does not exist, the system returns an error message.
 
 ---
@@ -563,23 +554,23 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 - The list of group members is returned to the user.
 
 **Main Flow:**
-1. Initiate Query for Group Members:
+1. **Initiate Query for Group Members:**
    - User sends a `GET` request to the REST API with the group ID.
 
-2. Validate Input:
+2. **Validate Input:**
    - System checks if the group exists in AD.
    - If the group does not exist, an error message is returned.
 
-3. Retrieve Group Members:
+3. **Retrieve Group Members:**
    - The system retrieves the list of group members from AD.
    - AD returns the group membership details.
 
-4. Return Results:
+4. **Return Results:**
    - The system saves the result back to the database.
    - A success response with the list of members is returned to the user.
 
 **Alternate Flows:**
-- Group Not Found:
+- **Group Not Found:**
    - If the group does not exist, the system returns an error message.
 
 ---
@@ -599,22 +590,22 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 - The command is executed according to its priority.
 
 **Main Flow:**
-1. Submit Command with Priority:
+1. **Submit Command with Priority:**
    - User sends a command request to the API, specifying the command and its priority level.
 
-2. Validate Command:
+2. **Validate Command:**
    - System checks the command format and priority level.
    - If validation fails, an error message is returned.
 
-3. Queue Command:
+3. **Queue Command:**
    - If valid, the system places the command in the processing queue based on priority (high, medium, low).
 
-4. Execute Command:
+4. **Execute Command:**
    - The system processes commands, executing higher-priority commands first.
    - System executes the command against Active Directory.
 
 **Alternate Flows:**
-- Command Validation Failure:
+- **Command Validation Failure:**
    - If the command is invalid, the system returns an error message detailing the issue.
 
 ---
@@ -633,17 +624,17 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 - Errors encountered during command execution are logged.
 
 **Main Flow:**
-1. Execute Command:
+1. **Execute Command:**
    - System attempts to execute a command against Active Directory.
 
-2. Check for Errors:
+2. **Check for Errors:**
    - If an error occurs during execution, the system logs the error details (e.g., command ID, error message).
 
-3. Return Error to User:
+3. **Return Error to User:**
    - System sends an appropriate error message to the user regarding the failed operation.
 
 **Alternate Flows:**
-- No Errors Encountered:
+- **No Errors Encountered:**
    - If the command executes successfully, the system proceeds to log the success instead.
 
 ---
@@ -651,7 +642,7 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 # Use Case 19: Validate Command Inputs Before Execution
 **Related User Story:** As a user, I want the system to validate command inputs before execution to prevent invalid requests from being processed.
 
-**xActors:**
+**Actors:**
 - User
 - System
 
@@ -662,18 +653,18 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 - Only valid commands are executed.
 
 **Main Flow:**
-1. Submit Command:
+1. **Submit Command:**
    - User sends a command request to the API.
 
-2. Validate Command Inputs:
+2. **Validate Command Inputs:**
    - System checks the format and required fields of the command.
    - If validation fails, an error message is returned.
 
-3. Execute Command:
+3. **Execute Command:**
    - If validation is successful, the system retrieves the command from the database and executes it in Active Directory.
 
 **Alternate Flows:**
-- Invalid Input:
+- **Invalid Input:**
    - If the input is invalid, the system returns an error message specifying the issues.
 
 ---
@@ -694,17 +685,17 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 - The command status is updated in the database.
 
 **Main Flow:**
-1. Execute Command:
+1. **Execute Command:**
    - The system executes a command against Active Directory.
 
-2. Update Command Status:
+2. **Update Command Status:**
    - System updates the command status in the database (e.g., success, failure).
 
-3. Notify User:
+3. **Notify User:**
    - A success response with the updated command status is returned to the user.
 
 **Alternate Flows:**
-- Status Update Failure:
+- **Status Update Failure:**
    - If the status update fails, the system returns an error message to the user.
 
 
@@ -725,21 +716,21 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 - Commands are executed within isolated Docker containers.
 
 **Main Flow:**
-1. Submit Command:
+1. **Submit Command:**
    - User sends a command request to the API.
 
-2. Launch Docker Container:
+2. **Launch Docker Container:**
    - The system launches a Docker container for the command execution.
 
-3. Execute Command:
+3. **Execute Command:**
    - The command is executed within the Docker container.
 
-4. Return Results:
+4. **Return Results:**
    - The results are returned to the user once the command execution is complete.
 
-5. Terminate Container:
+5. **Terminate Container:**
    - After execution, the Docker container is terminated to free resources.
 
 **Alternate Flows:**
-- Container Launch Failure:
+- **Container Launch Failure:**
    - If the Docker container fails to launch, an error message is returned to the user.
