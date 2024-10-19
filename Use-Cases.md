@@ -99,4 +99,4 @@
 
 ### Alternate Flows:
 - **Invalid Search Criteria:**
- - If the search criteria are invalid, the system returns an error message specifying the issue.
+  - If the search criteria are invalid, the system returns an error message specifying the issue.
