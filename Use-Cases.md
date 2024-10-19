@@ -1,4 +1,4 @@
-# Use case 1: Create New User Account in Active Directory
+# Use Case 1: Create New User Account in Active Directory
 
 **Related User Story:** As a user, I want to create new user accounts in AD through the REST API so that I can automate account management.
 
