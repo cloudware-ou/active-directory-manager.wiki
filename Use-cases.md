@@ -68,36 +68,34 @@
   - If an error occurs during execution, the system logs the error and returns an appropriate error message to the user.
 
 # Use Case 3: Query User Accounts in Active Directory
+
 **Related User Story:** As a user, I want to query user accounts in AD so that I can retrieve user details.
 
 **Actors:** 
 - User
 
 **Preconditions:**
-
 - The system is connected to Active Directory.
 - The user is authenticated and authorized to access user account details.
+
 **Postconditions:**
-
 - User account details are retrieved and returned to the user.
+
 **Main Flow:**
-
 1. **Initiate Query Request:**
-
 - User sends a GET request to the REST API, specifying the search criteria (e.g., username, email).
 Validate Input:
-
 - System checks if the search criteria are valid.
 - If validation fails, an error message is returned.
-2. **Query Active Directory:**
 
+2. **Query Active Directory:**
 - The system retrieves the command from the database and executes it in AD.
 - The AD returns user account details matching the criteria.
-3. **Return Results:**
 
+3. **Return Results:**
 - The system saves the result back to the database.
 - A success response with the user details is returned to the user.
-**Alternate Flows:**
 
+**Alternate Flows:**
 - **Invalid Search Criteria:**
-- If the search criteria are invalid, the system returns an error message specifying the issue.
+ - If the search criteria are invalid, the system returns an error message specifying the issue.
