@@ -12,21 +12,21 @@
 - A new user account is created in Active Directory.
 
 **Main Flow**
-1. **Initiate Account Creation:**
+1. Initiate Account Creation:
    - User sends a POST request to the REST API with the new user details.
    
-2. **Validate Input:**
+2. Validate Input:
    - System checks if all required fields are provided.
    - System checks if all required fields have a correct format.
    - If validation is successful, the command is saved to the database.
    - If validation fails, an error message is returned.
 
-3. **Create User Account:**
+3. Create User Account:
    - System retrieves the command from the database and executes it in AD to create the user account.
    - System confirms creation and returns a success response with the new user ID and saves the result back to the database.
 
 **Alternate Flows**
-- **Invalid Input:**
+- Invalid Input:
   - If the input is invalid, the system returns an error message specifying the issues.
 
 ---
@@ -46,7 +46,7 @@
 - The command is executed successfully.
 
 **Main Flow:**
-1. **Submit Command:**
+1. Submit Command:
    - User sends a command request to the API.
 
 2. **Validate Command:**
