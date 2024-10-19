@@ -249,3 +249,186 @@ As a user, I want to create new groups in AD through the REST API to organize us
 ### Alternate Flows:
 - **Invalid Input:**
    - If the input is invalid, the system returns an error message specifying the issue.
+
+---
+
+# Use Case 8: Disable or Enable User Account in Active Directory
+###Related User Story: 
+As a user, I want to enable or disable user accounts in AD using the REST API to manage user access.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to enable or disable accounts.
+
+### Postconditions:
+- The user account is enabled or disabled in Active Directory.
+
+### Main Flow:
+1. **Initiate Enable/Disable Request:**
+   - User sends a `PUT` request to the REST API with the user ID and the desired action (enable/disable).
+
+2. **Validate Input:**
+   - System checks if the user exists in AD.
+   - If the user does not exist, an error message is returned.
+
+3. **Execute Action:**
+   - The system retrieves the enable/disable command from the database and updates the user account status in AD.
+   - AD confirms the change.
+
+4. **Return Confirmation:**
+   - The system saves the result back to the database.
+   - A success response is returned to the user.
+
+### Alternate Flows:
+- **User Not Found:**
+   - If the user does not exist, the system returns an error message.
+
+---
+
+# Use Case 9: Add or Remove Users from Groups in Active Directory
+### Related User Story: 
+As a user, I want to add or remove users from groups in AD via the REST API to manage group memberships.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to modify group memberships.
+
+### Postconditions:
+- The user is added to or removed from the specified group in Active Directory.
+
+### Main Flow:
+1. **Initiate Group Membership Change Request:**
+   - User sends a `POST` or `DELETE` request to the REST API with the user ID and group ID.
+
+2. **Validate Input:**
+   - System checks if both the user and the group exist in AD.
+   - If validation fails, an error message is returned.
+
+3. **Modify Group Membership:**
+   - The system retrieves the command from the database and modifies the group membership in AD.
+   - AD confirms the action.
+
+4. **Return Confirmation:**
+   - The system saves the result back to the database.
+   - A success response is returned to the user.
+
+### Alternate Flows:
+- **User or Group Not Found:**
+   - If the user or group does not exist, the system returns an error message.
+
+---
+
+# Use Case 10: Assign Roles to Users in Active Directory
+### Related User Story: 
+As a user, I want to assign roles to users in AD via the REST API to manage their access rights.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to assign roles.
+
+### Postconditions:
+- The role is assigned to the user in Active Directory.
+
+### Main Flow:
+1. **Initiate Role Assignment Request:**
+   - User sends a `POST` request to the REST API with the user ID and the role to be assigned.
+
+2. **Validate Input:**
+   - System checks if the user exists and the role is valid.
+   - If validation fails, an error message is returned.
+
+3. **Assign Role:**
+   - The system retrieves the command from the database and assigns the role in AD.
+   - AD confirms the role assignment.
+
+4. **Return Confirmation:**
+   - The system saves the result back to the database.
+   - A success response is returned to the user.
+
+### Alternate Flows:
+-  **User or Role Not Found:**
+   - If the user or role does not exist, the system returns an error message.
+
+---
+
+# Use Case 11: Query Role Assignments in Active Directory
+### Related User Story: 
+As a user, I want to query role assignments in AD via the REST API to audit user permissions.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to query role assignments.
+
+### Postconditions:
+- Role assignment information is retrieved and returned to the user.
+
+### Main Flow:
+1. **Initiate Query Request:**
+   - User sends a `GET` request to the REST API with search criteria (e.g., user ID, role).
+
+2. **Validate Input:**
+   - System checks if the search criteria are valid.
+   - If validation fails, an error message is returned.
+
+3. **Query Role Assignments:**
+   - The system retrieves the role assignment data from AD.
+   - AD returns the role assignments.
+
+4. **Return Results:**
+   - The system saves the result back to the database.
+   - A success response with the role assignment details is returned to the user.
+
+
+### Alternate Flows:
+- **Invalid Search Criteria:**
+   - If the search criteria are invalid, the system returns an error message specifying the issue.
+
+---
+
+# Use Case 12: View Command Execution Status
+### Related User Story: 
+As a user, I want to view the status of command execution in AD to monitor task completion.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to view command statuses.
+
+## Postconditions:
+- The status of the command execution is displayed to the user.
+
+### Main Flow:
+1. **Initiate Status Query Request:**
+   - User sends a `GET` request to the REST API with the command ID.
+
+2. **Validate Input:**
+   - System checks if the command ID is valid.
+   - If validation fails, an error message is returned.
+
+3. **Retrieve Command Status:**
+   - The system retrieves the command status from the database.
+
+4. **Return Results:**
+   - A success response with the command status is returned to the user.
+
+
+### Alternate Flows:
+- **Command Not Found:**
+   - If the command ID does not exist, the system returns an error message specifying the issue.
+
+---
+
