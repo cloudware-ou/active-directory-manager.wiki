@@ -67,6 +67,8 @@
 - **Execution Error:**
   - If an error occurs during execution, the system logs the error and returns an appropriate error message to the user.
 
+---
+
 # Use Case 3: Query User Accounts in Active Directory
 
 ### Related User Story: As a user, I want to query user accounts in AD so that I can retrieve user details.
@@ -100,3 +102,39 @@
 ### Alternate Flows:
 - **Invalid Search Criteria:**
   - If the search criteria are invalid, the system returns an error message specifying the issue.
+
+---
+
+# Use Case 4: Update User Account in Active Directory
+### Related User Story: As a user, I want to update user account information in AD to keep user details current.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to update user account information.
+
+### Postconditions:
+- User account information is updated in Active Directory.
+
+### Main Flow:
+1. **Initiate Update Request:**
+   - User sends a PUT request to the REST API with updated user account details.
+
+2. **Validate Input:**
+   - System checks if the user exists in AD.
+   - System checks if all required fields for the update are provided and valid.
+   - If validation fails, an error message is returned.
+
+3. **Update User Account:**
+   - The system retrieves the command from the database and updates the user account in AD.
+   - AD confirms the update.
+
+4. **Return Confirmation:**
+   - The system saves the update result back to the database.
+   - A success response with the updated details is returned to the user.
+
+### Alternate Flows:
+- **Invalid Input:**
+   - If the input is invalid or the user does not exist, the system returns an error message specifying the issue.
