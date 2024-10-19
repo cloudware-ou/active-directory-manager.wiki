@@ -734,3 +734,42 @@
 **Alternate Flows:**
 - **Container Launch Failure:**
    - If the Docker container fails to launch, an error message is returned to the user.
+
+---
+
+
+# Use Case 22: Store Command Results in Database
+**Related User Story:** As a user, I want the system to write the results of executed commands back to the database to make them accessible to the REST API.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- A command has been executed against Active Directory.
+
+**Postconditions:**
+- The results of the executed command are stored in the database.
+
+**Main Flow:**
+1. **Execute Command:**
+   - The system executes a command against Active Directory.
+
+2. **Retrieve Command Results:**
+   - The system retrieves the output/results of the command execution.
+
+3. **Store Results:**
+   - The system writes the results to the database for later retrieval.
+
+4. **Notify User:**
+   - A success response confirming that the results have been stored is returned to the user.
+
+
+**Alternate Flows:**
+- **Result Storage Failure:**
+   - If the results cannot be stored, the system returns an error message detailing the issue.
+
+
+---
+
+
