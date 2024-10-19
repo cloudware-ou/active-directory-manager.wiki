@@ -477,39 +477,74 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 ---
 
 
-# Use Case 14: Delete User Account in Active Directory
+# Use Case 14: Create New Group in Active Directory
+**Related User Story:** As a user, I want to create new groups in AD through the REST API to organize users efficiently.
 
-### Related User Story: 
-As a user, I want to delete user accounts in AD through the REST API to remove outdated accounts.
-
-### Actors:
+**Actors:**
 - User
 
-### Preconditions:
+**Preconditions:**
 - The system is connected to Active Directory.
-- The user is authenticated and authorized to delete accounts.
+- The user is authenticated and authorized to create groups.
 
-### Postconditions:
-- The user account is deleted from Active Directory.
+**Postconditions:**
+- A new group is created in Active Directory.
 
-### Main Flow:
-1. **Initiate Account Deletion:**
-   - User sends a `DELETE` request to the REST API with the user ID.
+**Main Flow:**
+1. Initiate Group Creation Request:
+   - User sends a `POST` request to the REST API with the group details (e.g., group name, description).
 
-2. **Validate Input:**
-   - System checks if the user exists in AD.
-   - If the user does not exist, an error message is returned.
+2. Validate Input:
+   - System checks if all required fields are provided and if the group name is unique.
+   - If validation fails, an error message is returned.
 
-3. **Delete User Account:**
-   - The system retrieves the deletion command from the database and executes it in AD.
-   - AD confirms the deletion.
+3. Create Group:
+   - The system retrieves the command from the database and creates the group in AD.
+   - AD confirms the group creation.
 
-4. **Return Confirmation:**
+4. Return Confirmation:
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
-### Alternate Flows:
-- **User Not Found:**
-   - If the user does not exist, the system returns an error message.
+**Alternate Flows:**
+- Invalid Input or Duplicate Group Name:
+   - If the group name already exists or the input is invalid, an error message is returned.
 
 ---
+
+# Use Case 15: Delete Group in Active Directory
+
+**Related User Story:** As a user, I want to delete groups in AD through the REST API to remove obsolete groups.
+
+**Actors:**
+- User
+
+**Preconditions:**
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to delete groups.
+
+**Postconditions:**
+- The group is deleted from Active Directory.
+
+**Main Flow:**
+1. Initiate Group Deletion Request:
+   - User sends a `DELETE` request to the REST API with the group ID.
+
+2. Validate Input:
+   - System checks if the group exists in AD.
+   - If the group does not exist, an error message is returned.
+
+3. Delete Group:
+   - The system retrieves the deletion command from the database and deletes the group in AD.
+   - AD confirms the deletion.
+
+4. Return Confirmation:
+   - The system saves the result back to the database.
+   - A success response is returned to the user.
+
+**Alternate Flows:**
+- Group Not Found:
+   - If the group does not exist, the system returns an error message.
+
+---
+
