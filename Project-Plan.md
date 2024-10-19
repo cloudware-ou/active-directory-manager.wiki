@@ -225,11 +225,13 @@
 - **Implement command queuing and ensure execution in the correct order**
   - Develop logic to queue commands and manage execution order ([#22](../issues/22))
     - **Estimate:** 2 hours
+    - **Actual:** 3 hours
     - **Priority:** Must-have
 
 - **Set up Docker containers for isolated PowerShell command execution**
   - Configure Docker containers to run PowerShell commands securely ([#25](../issues/25))
     - **Estimate:** 3 hours
+    - **Actual:** 4 hours
     - **Priority:** Must-have
 
 - **Configure PostgreSQL database for storing command requests and results**
@@ -259,6 +261,7 @@
 - **Release notes and use cases**
   - Prepare release notes and document use cases for the current iteration ([#55](../issues/55), [#56](../issues/56))
     - **Estimate:** 9 hours
+    - **Actual:**
     - **Priority:** Must-have
 
 ### 5. Continuous Integration Setup
@@ -269,8 +272,9 @@
 
 ### 6. UI Wireframes/Examples
 - Create detailed input-output examples for key API endpoints
-- **Priority:** Should-have
+- **Priority:** Must-have
 - **Estimate:** 5 hours
+- **Actual:** 
 
 
 ## Iteration 3
