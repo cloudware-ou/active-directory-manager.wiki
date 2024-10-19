@@ -97,6 +97,6 @@
 - The system saves the result back to the database.
 - A success response with the user details is returned to the user.
 
-## Alternate Flows:
-- ### Invalid Search Criteria:
+**Alternate Flows:**
+-  ***Invalid Search Criteria:***
  - If the search criteria are invalid, the system returns an error message specifying the issue.
