@@ -217,6 +217,7 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 ---
 
 # Use Case 7: Create New Group in Active Directory
+
 ### Related User Story: 
 As a user, I want to create new groups in AD through the REST API to organize users efficiently.
 
@@ -253,6 +254,7 @@ As a user, I want to create new groups in AD through the REST API to organize us
 ---
 
 # Use Case 8: Disable or Enable User Account in Active Directory
+
 ###Related User Story: 
 As a user, I want to enable or disable user accounts in AD using the REST API to manage user access.
 
@@ -289,6 +291,7 @@ As a user, I want to enable or disable user accounts in AD using the REST API to
 ---
 
 # Use Case 9: Add or Remove Users from Groups in Active Directory
+
 ### Related User Story: 
 As a user, I want to add or remove users from groups in AD via the REST API to manage group memberships.
 
@@ -325,6 +328,7 @@ As a user, I want to add or remove users from groups in AD via the REST API to m
 ---
 
 # Use Case 10: Assign Roles to Users in Active Directory
+
 ### Related User Story: 
 As a user, I want to assign roles to users in AD via the REST API to manage their access rights.
 
@@ -361,6 +365,7 @@ As a user, I want to assign roles to users in AD via the REST API to manage thei
 ---
 
 # Use Case 11: Query Role Assignments in Active Directory
+
 ### Related User Story: 
 As a user, I want to query role assignments in AD via the REST API to audit user permissions.
 
@@ -398,6 +403,7 @@ As a user, I want to query role assignments in AD via the REST API to audit user
 ---
 
 # Use Case 12: View Command Execution Status
+
 ### Related User Story: 
 As a user, I want to view the status of command execution in AD to monitor task completion.
 
@@ -432,3 +438,78 @@ As a user, I want to view the status of command execution in AD to monitor task 
 
 ---
 
+
+# Use Case 13: Reset User Password in Active Directory
+
+### Related User Story: 
+As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to reset passwords.
+
+### Postconditions:
+- The user’s password is reset in Active Directory.
+
+### Main Flow:
+1. **Initiate Password Reset Request:**
+   - User sends a `PUT` request to the REST API with the user ID and the new password.
+
+2. **Validate Input:**
+   - System checks if the user exists in AD and if the password meets AD policy requirements.
+   - If validation fails, an error message is returned.
+
+3. **Reset Password:**
+    - The system retrieves the command from the database and executes it in AD to reset the password.
+   - AD confirms the password reset.
+
+4. **Return Confirmation:**
+   - The system saves the result back to the database.
+   - A success response is returned to the user.
+
+### Alternate Flows:
+- **User Not Found or Invalid Password:**
+   - If the user does not exist or the password fails validation, an error message is returned.
+
+---
+
+
+# Use Case 14: Delete User Account in Active Directory
+
+### Related User Story: 
+As a user, I want to delete user accounts in AD through the REST API to remove outdated accounts.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to delete accounts.
+
+### Postconditions:
+- The user account is deleted from Active Directory.
+
+### Main Flow:
+1. **Initiate Account Deletion:**
+   - User sends a `DELETE` request to the REST API with the user ID.
+
+2. **Validate Input:**
+   - System checks if the user exists in AD.
+   - If the user does not exist, an error message is returned.
+
+3. **Delete User Account:**
+   - The system retrieves the deletion command from the database and executes it in AD.
+   - AD confirms the deletion.
+
+4. **Return Confirmation:**
+   - The system saves the result back to the database.
+   - A success response is returned to the user.
+
+### Alternate Flows:
+- **User Not Found:**
+   - If the user does not exist, the system returns an error message.
+
+---
