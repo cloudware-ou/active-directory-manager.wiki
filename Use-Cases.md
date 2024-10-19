@@ -83,19 +83,19 @@
 
 ### Main Flow:
 1. **Initiate Query Request:**
-- User sends a GET request to the REST API, specifying the search criteria (e.g., username, email).
+   - User sends a GET request to the REST API, specifying the search criteria (e.g., username, email).
 
 2. **Validate Input:**
-- System checks if the search criteria are valid.
-- If validation fails, an error message is returned.
+   - System checks if the search criteria are valid.
+   - If validation fails, an error message is returned.
 
 3. **Query Active Directory:**
-- The system retrieves the command from the database and executes it in AD.
-- The AD returns user account details matching the criteria.
+   - The system retrieves the command from the database and executes it in AD.
+   - The AD returns user account details matching the criteria.
 
 4. **Return Results:**
-- The system saves the result back to the database.
-- A success response with the user details is returned to the user.
+   - The system saves the result back to the database.
+   - A success response with the user details is returned to the user.
 
 ### Alternate Flows:
 - **Invalid Search Criteria:**
