@@ -180,7 +180,8 @@
 
 # Use Case 6: Reset User Password in Active Directory
 
-### Related User Story: As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
+### Related User Story: 
+As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
 
 ### Actors:
 - User
