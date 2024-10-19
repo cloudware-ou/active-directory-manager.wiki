@@ -85,7 +85,7 @@
 
 ### Main Flow:
 1. **Initiate Query Request:**
-   - User sends a GET request to the REST API, specifying the search criteria (e.g., username, email).
+   - User sends a `GET` request to the REST API, specifying the search criteria.
 
 2. **Validate Input:**
    - System checks if the search criteria are valid.
@@ -121,7 +121,7 @@
 
 ### Main Flow:
 1. **Initiate Update Request:**
-   - User sends a PUT request to the REST API with updated user account details.
+   - User sends a `PUT` request to the REST API with updated user account details.
 
 2. **Validate Input:**
    - System checks if the user exists in AD.
@@ -175,3 +175,40 @@
 ### Alternate Flows:
 - **User Not Found:**
    - If the user account does not exist, the system returns an error message specifying the issue.
+
+---
+
+# Use Case 6: Reset User Password in Active Directory
+
+### Related User Story: As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to reset passwords.
+
+### Postconditions:
+- The user password is reset in Active Directory.
+
+### Main Flow:
+1. **Initiate Password Reset Request:**
+   - User sends a POST request to the REST API with the user ID and the new password.
+
+2. **Validate Input:**
+   - System checks if the user exists in AD.
+   - System validates the new password format.
+   - If validation fails, an error message is returned.
+
+3. **Reset Password:**
+   - The system retrieves the reset password command from the database and updates the user password in AD.
+   - AD confirms the password reset.
+
+4. **Return Confirmation:**
+   - The system saves the reset result back to the database.
+   - A success response is returned to the user.
+
+### Alternate Flows:
+- **Invalid Password Format or User Not Found:**
+   - If the password format is invalid or the user does not exist, the system returns an error message specifying the issue.
