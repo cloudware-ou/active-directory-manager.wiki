@@ -584,4 +584,162 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 
 ---
 
+# Use Case 17: Prioritize Command Execution in Active Directory
 
+**Related User Story:** As a user, I want the system to prioritize urgent commands when executing, ensuring critical operations are completed promptly.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- Commands are queued for processing.
+
+**Postconditions:**
+- The command is executed according to its priority.
+
+**Main Flow:**
+1. Submit Command with Priority:
+   - User sends a command request to the API, specifying the command and its priority level.
+
+2. Validate Command:
+   - System checks the command format and priority level.
+   - If validation fails, an error message is returned.
+
+3. Queue Command:
+   - If valid, the system places the command in the processing queue based on priority (high, medium, low).
+
+4. Execute Command:
+   - The system processes commands, executing higher-priority commands first.
+   - System executes the command against Active Directory.
+
+**Alternate Flows:**
+- Command Validation Failure:
+   - If the command is invalid, the system returns an error message detailing the issue.
+
+---
+
+# Use Case 18: Log Command Execution Errors
+**Related User Story:** As a user, I want a system to handle command execution errors and log them to provide feedback on failed operations.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The system is connected to Active Directory.
+
+**Postconditions:**
+- Errors encountered during command execution are logged.
+
+**Main Flow:**
+1. Execute Command:
+   - System attempts to execute a command against Active Directory.
+
+2. Check for Errors:
+   - If an error occurs during execution, the system logs the error details (e.g., command ID, error message).
+
+3. Return Error to User:
+   - System sends an appropriate error message to the user regarding the failed operation.
+
+**Alternate Flows:**
+- No Errors Encountered:
+   - If the command executes successfully, the system proceeds to log the success instead.
+
+---
+
+# Use Case 19: Validate Command Inputs Before Execution
+**Related User Story:** As a user, I want the system to validate command inputs before execution to prevent invalid requests from being processed.
+
+**xActors:**
+- User
+- System
+
+**Preconditions:**
+- The system is connected to Active Directory.
+
+**Postconditions:**
+- Only valid commands are executed.
+
+**Main Flow:**
+1. Submit Command:
+   - User sends a command request to the API.
+
+2. Validate Command Inputs:
+   - System checks the format and required fields of the command.
+   - If validation fails, an error message is returned.
+
+3. Execute Command:
+   - If validation is successful, the system retrieves the command from the database and executes it in Active Directory.
+
+**Alternate Flows:**
+- Invalid Input:
+   - If the input is invalid, the system returns an error message specifying the issues.
+
+---
+
+
+# Use Case 20: Update Command Status in Database
+
+**Related User Story:** As a user, I want the system to update command status in the database after execution, so I know which commands have been completed and their outcomes.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The command has been executed.
+
+**Postconditions:**
+- The command status is updated in the database.
+
+**Main Flow:**
+1. Execute Command:
+   - The system executes a command against Active Directory.
+
+2. Update Command Status:
+   - System updates the command status in the database (e.g., success, failure).
+
+3. Notify User:
+   - A success response with the updated command status is returned to the user.
+
+**Alternate Flows:**
+- Status Update Failure:
+   - If the status update fails, the system returns an error message to the user.
+
+
+---
+
+# Use Case 21: Container Management for Command Execution
+
+**Related User Story:** As a user, I want the command execution environment to be isolated within Docker containers, ensuring that my Active Directory operations are secure and do not affect other system processes.
+
+**Actors:**
+- User
+- System (Docker)
+
+**Preconditions:**
+- Docker is set up and configured for command execution.
+
+**Postconditions:**
+- Commands are executed within isolated Docker containers.
+
+**Main Flow:**
+1. Submit Command:
+   - User sends a command request to the API.
+
+2. Launch Docker Container:
+   - The system launches a Docker container for the command execution.
+
+3. Execute Command:
+   - The command is executed within the Docker container.
+
+4. Return Results:
+   - The results are returned to the user once the command execution is complete.
+
+5. Terminate Container:
+   - After execution, the Docker container is terminated to free resources.
+
+**Alternate Flows:**
+- Container Launch Failure:
+   - If the Docker container fails to launch, an error message is returned to the user.
