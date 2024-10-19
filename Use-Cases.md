@@ -773,3 +773,66 @@
 ---
 
 
+# Use Case 23: Ensure Data Encryption for API Requests
+**Related User Story:** As a user, I want all data transmitted to and from the API to be encrypted using HTTPS, ensuring that my data is secure during access.
+
+**Actors:**
+- User
+- System
+
+**Preconditions:**
+- The API is configured to support HTTPS.
+
+**Postconditions:**
+- All data transmitted to and from the API is encrypted.
+
+**Main Flow:**
+1. **Send API Request:**
+   - User sends a request to the API using HTTPS.
+
+2. **Encrypt Data:**
+   - The system ensures that all data transmitted is encrypted during transit.
+
+3. **Receive Encrypted Response:**
+   - The system returns an encrypted response to the user.
+
+4. **Decrypt Response:**
+   - The user’s client decrypts the response for readability.
+
+**Alternate Flows:**
+- **HTTPS Configuration Failure:**
+   - If the API is not configured to use HTTPS, the system returns an error message indicating that the request cannot be processed securely.
+
+
+---
+
+
+# Use Case 24: Documentation Access for New Users
+
+**Related User Story:** As a new user, I want detailed documentation for setup, configuration, and usage so that I can deploy and use both applications without confusion.
+
+**Actors:**
+- New User
+
+**Preconditions:**
+- The documentation is prepared and accessible.
+
+**Postconditions:**
+- The new user can view and understand the documentation.
+
+**Main Flow:**
+1. **Access Documentation:**
+   - The new user navigates to the documentation site.
+
+2. **Browse Topics:**
+  - The user browses through the available topics (setup, configuration, usage).
+
+3. **Read Documentation:**
+   - The user reads through the documentation to understand how to deploy and use the applications.
+
+4. **Follow Setup Instructions:**
+   - The user follows the instructions provided in the documentation to set up the applications.
+
+**Alternate Flows:**
+- **Documentation Not Found:**
+   - If the documentation is unavailable, the user receives an error message indicating that it cannot be found.
