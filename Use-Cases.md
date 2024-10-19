@@ -548,3 +548,40 @@ As a user, I want to reset user passwords in AD via the REST API to assist with 
 
 ---
 
+# Use Case 16: List All Members of a Group in Active Directory
+
+**Related User Story:** As a user, I want to list all members of a group in AD using the REST API to audit group composition.
+
+**Actors:**
+- User
+
+**Preconditions:**
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to query group memberships.
+
+**Postconditions:**
+- The list of group members is returned to the user.
+
+**Main Flow:**
+1. Initiate Query for Group Members:
+   - User sends a `GET` request to the REST API with the group ID.
+
+2. Validate Input:
+   - System checks if the group exists in AD.
+   - If the group does not exist, an error message is returned.
+
+3. Retrieve Group Members:
+   - The system retrieves the list of group members from AD.
+   - AD returns the group membership details.
+
+4. Return Results:
+   - The system saves the result back to the database.
+   - A success response with the list of members is returned to the user.
+
+**Alternate Flows:**
+- Group Not Found:
+   - If the group does not exist, the system returns an error message.
+
+---
+
+
