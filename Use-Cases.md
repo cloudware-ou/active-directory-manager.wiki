@@ -106,6 +106,7 @@
 ---
 
 # Use Case 4: Update User Account in Active Directory
+
 ### Related User Story: As a user, I want to update user account information in AD to keep user details current.
 
 ### Actors:
@@ -138,3 +139,39 @@
 ### Alternate Flows:
 - **Invalid Input:**
    - If the input is invalid or the user does not exist, the system returns an error message specifying the issue.
+
+---
+
+# Use Case 5: Delete User Account in Active Directory
+
+### Related User Story: As a user, I want to delete user accounts in AD through the REST API to remove outdated accounts.
+
+### Actors:
+- User
+
+### Preconditions:
+- The system is connected to Active Directory.
+- The user is authenticated and authorized to delete accounts.
+
+### Postconditions:
+- The user account is deleted from Active Directory.
+
+### Main Flow:
+1. **Initiate Delete Request:**
+   - User sends a `DELETE` request to the REST API with the user ID or account details to be deleted.
+
+2. **Validate Input:**
+   - System checks if the user exists in AD.
+   - If the user does not exist, an error message is returned.
+
+4. **Delete User Account:**
+   - The system retrieves the delete command from the database and deletes the user account in AD.
+   - AD confirms deletion.
+
+5. **Return Confirmation:**
+   - The system saves the delete result back to the database.
+   - A success response is returned to the user.
+
+### Alternate Flows:
+- **User Not Found:**
+   - If the user account does not exist, the system returns an error message specifying the issue.
