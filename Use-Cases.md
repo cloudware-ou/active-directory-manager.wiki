@@ -431,44 +431,8 @@
 ---
 
 
-# Use Case 13: Reset User Password in Active Directory
 
-**Related User Story:** As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
-
-**Actors:**
-- User
-
-**Preconditions:**
-- The system is connected to Active Directory.
-- The user is authenticated and authorized to reset passwords.
-
-**Postconditions:**
-- The user’s password is reset in Active Directory.
-
-**Main Flow:**
-1. **Initiate Password Reset Request:**
-   - User sends a `PUT` request to the REST API with the user ID and the new password.
-
-2. **Validate Input:**
-   - System checks if the user exists in AD and if the password meets AD policy requirements.
-   - If validation fails, an error message is returned.
-
-3. **Reset Password:**
-    - The system retrieves the command from the database and executes it in AD to reset the password.
-   - AD confirms the password reset.
-
-4. **Return Confirmation:**
-   - The system saves the result back to the database.
-   - A success response is returned to the user.
-
-**Alternate Flows:**
-- **User Not Found or Invalid Password:**
-   - If the user does not exist or the password fails validation, an error message is returned.
-
----
-
-
-# Use Case 14: Create New Group in Active Directory
+# Use Case 13: Create New Group in Active Directory
 **Related User Story:** As a user, I want to create new groups in AD through the REST API to organize users efficiently.
 
 **Actors:**
@@ -503,7 +467,7 @@
 
 ---
 
-# Use Case 15: Delete Group in Active Directory
+# Use Case 14: Delete Group in Active Directory
 
 **Related User Story:** As a user, I want to delete groups in AD through the REST API to remove obsolete groups.
 
@@ -539,7 +503,7 @@
 
 ---
 
-# Use Case 16: List All Members of a Group in Active Directory
+# Use Case 15: List All Members of a Group in Active Directory
 
 **Related User Story:** As a user, I want to list all members of a group in AD using the REST API to audit group composition.
 
@@ -575,7 +539,7 @@
 
 ---
 
-# Use Case 17: Prioritize Command Execution in Active Directory
+# Use Case 16: Prioritize Command Execution in Active Directory
 
 **Related User Story:** As a user, I want the system to prioritize urgent commands when executing, ensuring critical operations are completed promptly.
 
@@ -610,7 +574,7 @@
 
 ---
 
-# Use Case 18: Log Command Execution Errors
+# Use Case 17: Log Command Execution Errors
 **Related User Story:** As a user, I want a system to handle command execution errors and log them to provide feedback on failed operations.
 
 **Actors:**
@@ -639,7 +603,7 @@
 
 ---
 
-# Use Case 19: Validate Command Inputs Before Execution
+# Use Case 18: Validate Command Inputs Before Execution
 **Related User Story:** As a user, I want the system to validate command inputs before execution to prevent invalid requests from being processed.
 
 **Actors:**
@@ -670,7 +634,7 @@
 ---
 
 
-# Use Case 20: Update Command Status in Database
+# Use Case 19: Update Command Status in Database
 
 **Related User Story:** As a user, I want the system to update command status in the database after execution, so I know which commands have been completed and their outcomes.
 
@@ -701,7 +665,7 @@
 
 ---
 
-# Use Case 21: Container Management for Command Execution
+# Use Case 20: Container Management for Command Execution
 
 **Related User Story:** As a user, I want the command execution environment to be isolated within Docker containers, ensuring that my Active Directory operations are secure and do not affect other system processes.
 
@@ -738,7 +702,7 @@
 ---
 
 
-# Use Case 22: Store Command Results in Database
+# Use Case 21: Store Command Results in Database
 **Related User Story:** As a user, I want the system to write the results of executed commands back to the database to make them accessible to the REST API.
 
 **Actors:**
@@ -773,7 +737,7 @@
 ---
 
 
-# Use Case 23: Ensure Data Encryption for API Requests
+# Use Case 22: Ensure Data Encryption for API Requests
 **Related User Story:** As a user, I want all data transmitted to and from the API to be encrypted using HTTPS, ensuring that my data is secure during access.
 
 **Actors:**
@@ -807,7 +771,7 @@
 ---
 
 
-# Use Case 24: Documentation Access for New Users
+# Use Case 23: Documentation Access for New Users
 
 **Related User Story:** As a new user, I want detailed documentation for setup, configuration, and usage so that I can deploy and use both applications without confusion.
 
