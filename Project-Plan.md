@@ -261,7 +261,7 @@
 - **Release notes and use cases**
   - Prepare release notes and document use cases for the current iteration ([#55](../issues/55), [#56](../issues/56))
     - **Estimate:** 9 hours
-    - **Actual:**
+    - **Actual:** 8 hours
     - **Priority:** Must-have
 
 ### 5. Continuous Integration Setup
@@ -274,7 +274,7 @@
 - Create detailed input-output examples for key API endpoints
 - **Priority:** Must-have
 - **Estimate:** 5 hours
-- **Actual:** 
+- **Actual:** 1 hour 
 
 
 ## Iteration 3
