@@ -13,4 +13,4 @@
 9. **SA 6**: The system sends a response for user with command execution results. (In this example the response is "No output from command.
 " as user creation does not give output)
 
-We can verify that the execution was successful by submitting another request with payload `{"command": "Get-ADUser -Filter * -SearchBase \"DC=Domain,DC=ee\""}`
+We can verify if the execution was successful by submitting another request with payload `{"command": "Get-ADUser -Filter * -SearchBase \"DC=Domain,DC=ee\""}`
