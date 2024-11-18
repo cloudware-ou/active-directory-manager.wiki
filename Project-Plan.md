@@ -280,8 +280,8 @@
 ## Iteration 3
 
 ### Meeting with a customer
-    - **Estimate:** 2 hours
-    - **Actual:** 2 hours
+- **Estimate:** 2 hours
+- **Actual:** 2 hours
 
 
 ### 1. Core API Design
