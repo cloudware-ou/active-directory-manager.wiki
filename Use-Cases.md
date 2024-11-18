@@ -566,14 +566,34 @@
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
-**Alternate Flows:**
+**Alternate flows:**
 -  **User or Role Not Found:**
    - If the user or role does not exist, the system returns an error message.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful role assignment**
+- **Scenario**: The user successfully assigns a role to a user.
+- **Steps**:  
+  1. Send a POST request with valid user ID and role.
+  2. The system assigns the role to the user in AD.
+- **Expected result**:  
+  - The role is successfully assigned to the user.
+- **Pass criteria**:  
+  - A success response confirming the role assignment is returned.
+
+**Acceptance test 2: Invalid role or user**
+- **Scenario**: The user or role does not exist.
+- **Steps**:  
+  1. Send a POST request with a non-existent user or invalid role.
+- **Expected result**:  
+  - An error message indicating that the user or role was not found.
+- **Pass criteria**:  
+  - A clear error message specifying the issue is returned.
 
 ---
 
-# Use Case 11: Query Role Assignments in Active Directory
+# Use Case 11: Query role assignments in Active Directory
 
 **Related User Story:** As a user, I want to query role assignments in AD via the REST API to audit user permissions.
 
@@ -608,9 +628,30 @@
 - **Invalid Search Criteria:**
    - If the search criteria are invalid, the system returns an error message specifying the issue.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful query**
+- **Scenario**: The user successfully queries role assignments.
+- **Steps**:  
+  1. Send a GET request with valid search criteria.
+  2. The system retrieves the role assignment data from AD.
+- **Expected result**:  
+  - The role assignment details are returned successfully.
+- **Pass criteria**:  
+  - A success response with the role assignments is returned.
+
+**Acceptance test 2: Invalid search criteria**
+- **Scenario**: The user submits invalid search criteria.
+- **Steps**:  
+  1. Send a GET request with invalid search criteria.
+- **Expected result**:  
+  - An error message specifying the invalid criteria is returned.
+- **Pass criteria**:  
+  - A clear error message indicating the issue is returned.
+
 ---
 
-# Use Case 12: View Command Execution Status
+# Use Case 12: View command execution status
 
 **Related User Story:** As a user, I want to view the status of command execution in AD to monitor task completion.
 
@@ -643,11 +684,30 @@
 - **Command Not Found:**
    - If the command ID does not exist, the system returns an error message specifying the issue.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful command status retrieval**
+- **Scenario**: The user successfully retrieves the status of a command.
+- **Steps**:  
+  1. Send a GET request with a valid command ID.
+  2. The system retrieves the command status.
+- **Expected Result**:  
+  - The command status is returned successfully.
+- **Pass Criteria**:  
+  - A success response with the command status is returned.
+
+**Acceptance test 2: Command not found**
+- **Scenario**: The command ID does not exist.
+- **Steps**:  
+  1. Send a GET request with a non-existent command ID.
+- **Expected result**:  
+  - An error message indicating the command was not found is returned.
+- **Pass criteria**:  
+  - A clear error message specifying the issue is returned.
+
 ---
 
-
-
-# Use Case 13: Create New Group in Active Directory
+# Use Case 13: Create new group in Active Directory
 **Related User Story:** As a user, I want to create new groups in AD through the REST API to organize users efficiently.
 
 **Actors:**
@@ -680,9 +740,30 @@
 - **Invalid Input or Duplicate Group Name:**
    - If the group name already exists or the input is invalid, an error message is returned.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful group creation**
+- **Scenario**: The user successfully creates a new group.
+- **Steps**:  
+  1. Send a POST request with valid group details.
+  2. The system creates the group in AD.
+- **Expected result**:  
+  - A new group is created successfully in AD.
+- **Pass criteria**:  
+  - A success response with group details is returned.
+
+**Acceptance test 2: Invalid or duplicate group name**
+- **Scenario**: The group name is invalid or already exists.
+- **Steps**:  
+  1. Send a POST request with an invalid or duplicate group name.
+- **Expected result**:  
+  - An error message indicating the invalid input or duplication is returned.
+- **Pass criteria**:  
+  - A clear error message is returned.
+
 ---
 
-# Use Case 14: Delete Group in Active Directory
+# Use Case 14: Delete group in Active Directory
 
 **Related User Story:** As a user, I want to delete groups in AD through the REST API to remove obsolete groups.
 
@@ -716,9 +797,30 @@
 - **Group Not Found:**
    - If the group does not exist, the system returns an error message.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful group deletion**
+- **Scenario**: The user successfully deletes a group.
+- **Steps**:  
+  1. Send a DELETE request with a valid group ID.
+  2. The system deletes the group in AD.
+- **Expected Result**:  
+  - The group is deleted successfully from AD.
+- **Pass Criteria**:  
+  - A success confirmation is returned.
+
+**Acceptance test 2: Group not found**
+- **Scenario**: The group does not exist.
+- **Steps**:  
+  1. Send a DELETE request for a non-existent group.
+- **Expected result**:  
+  - An error message indicating the group was not found is returned.
+- **Pass criteria**:  
+  - A clear error message specifying the issue is returned.
+
 ---
 
-# Use Case 15: List All Members of a Group in Active Directory
+# Use Case 15: List all members of a group in Active Directory
 
 **Related User Story:** As a user, I want to list all members of a group in AD using the REST API to audit group composition.
 
@@ -751,6 +853,27 @@
 **Alternate Flows:**
 - **Group Not Found:**
    - If the group does not exist, the system returns an error message.
+
+**Acceptance criteria**
+
+**Acceptance test 1: Successful group membership query**
+- **Scenario**: The user successfully lists all members of a group.
+- **Steps**:  
+  1. Send a GET request with a valid group ID.
+  2. The system retrieves the group membership details.
+- **Expected result**:  
+  - The list of group members is returned successfully.
+- **Pass criteria**:  
+  - A success response with the group members is returned.
+
+**Acceptance test 2: Group not Found**
+- **Scenario**: The group does not exist.
+- **Steps**:  
+  1. Send a GET request for a non-existent group.
+- **Expected result**:  
+  - An error message indicating the group was not found is returned.
+- **Pass criteria**:  
+  - A clear error message specifying the issue is returned.
 
 ---
 
@@ -786,6 +909,27 @@
 **Alternate Flows:**
 - **Command Validation Failure:**
    - If the command is invalid, the system returns an error message detailing the issue.
+
+#### Acceptance criteria
+
+**Acceptance test 1: Successful command execution with priority**
+- **Scenario**: The user successfully prioritizes and executes a command.
+- **Steps**:  
+  1. Submit a command with a specified priority.
+  2. The system executes the command based on the priority.
+- **Expected result**:  
+  - The system processes and executes the command in the correct priority order.
+- **Pass criteria**:  
+  - A success response confirming the command execution is returned.
+
+**Acceptance test 2: Command validation failure**
+- **Scenario**: The command is invalid or has an invalid priority level.
+- **Steps**:  
+  1. Submit an invalid command or priority level.
+- **Expected result**:  
+  - An error message indicating the validation failure is returned.
+- **Pass criteria**:  
+  - A clear error message specifying the issue is returned.
 
 ---
 
