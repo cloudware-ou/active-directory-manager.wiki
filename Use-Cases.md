@@ -160,6 +160,27 @@
 - **Invalid Search Criteria:**
   - If the search criteria are invalid, the system returns an error message specifying the issue.
 
+**Acceptance Criteria**
+
+**Acceptance Test 1: Successful Query**
+- **Scenario**: The user submits a valid query.
+- **Steps**:  
+  1. Send a GET request with valid search criteria.
+  2. The system executes the query and returns matching results.
+- **Expected result**:  
+  - The matching user details are returned from AD.
+- **Pass criteria**:  
+  - A success confirmation with the results is returned.
+
+**Acceptance Test 2: Invalid search criteria**
+- **Scenario**: The user submits an invalid query.
+- **Steps**:  
+  1. Send a GET request with invalid search criteria.
+- **Expected result**:  
+  - An error message specifying the invalid criteria is returned.
+- **Pass criteria**:  
+  - A clear error message is returned.
+
 ---
 
 # Use Case 4: Update user account in Active Directory
@@ -197,6 +218,27 @@
 - **Invalid Input:**
    - If the input is invalid or the user does not exist, the system returns an error message specifying the issue.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful update**
+- **Scenario**: The user submits valid account update details.
+- **Steps**:  
+  1. Send a PUT request with valid user details.
+  2. The system validates and updates the account in AD.
+- **Expected Result**:  
+  - The user account is updated successfully in AD.
+- **Pass Criteria**:  
+  - A success confirmation with updated user details is returned.
+
+**Acceptance test 2: Invalid input**
+- **Scenario**: The user submits invalid or incomplete account details.
+- **Steps**:  
+  1. Send a PUT request with invalid or incomplete details.
+- **Expected Result**:  
+  - The system returns an error message specifying the invalid input.
+- **Pass Criteria**:  
+  - A clear error message is returned.
+
 ---
 
 # Use Case 5: Delete User Account in Active Directory
@@ -233,9 +275,30 @@
 - **User Not Found:**
    - If the user account does not exist, the system returns an error message specifying the issue.
 
+**Acceptance criteria**
+
+**Acceptance Test 1: Successful deletion**
+- **Scenario**: The user successfully deletes an account.
+- **Steps**:  
+  1. Send a DELETE request with a valid user ID.
+  2. The system deletes the account in AD.
+- **Expected result**:  
+  - The user account is deleted successfully from AD.
+- **Pass criteria**:  
+  - A success confirmation is returned.
+
+**Acceptance test 2: User not found**
+- **Scenario**: The user does not exist in AD.
+- **Steps**:  
+  1. Send a DELETE request for a non-existent user.
+- **Expected result**:  
+  - An error message indicating the user was not found is returned.
+- **Pass criteria**:  
+  - A clear error message is returned.
+
 ---
 
-# Use Case 6: Reset User Password in Active Directory
+# Use Case 6: Reset user password in Active Directory
 
 **Related User Story:** As a user, I want to reset user passwords in AD via the REST API to assist with password recovery.
 
@@ -269,6 +332,36 @@
 **Alternate Flows:**
 - **Invalid Password Format or User Not Found:**
    - If the password format is invalid or the user does not exist, the system returns an error message specifying the issue.
+
+**Acceptance Criteria**
+
+**Acceptance test 1: Successful password reset**
+- **Scenario**: The user submits a valid reset request.
+- **Steps**:  
+  1. Send a POST request with the user ID and valid new password.
+  2. The system validates the request and updates the password.
+- **Expected result**:  
+  - The user's password is reset successfully in AD.
+- **Pass criteria**:  
+  - A success confirmation is returned.
+
+**Acceptance test 2: Invalid password format**
+- **Scenario**: The user submits a password that doesn't meet the required format.
+- **Steps**:  
+  1. Send a POST request with an invalid password format.
+- **Expected Result**:  
+  - The system returns an error message indicating the password is invalid.
+- **Pass criteria**:  
+  - A clear message about password format requirements is returned.
+
+**Acceptance Test 3: User not found**
+- **Scenario**: The user doesn't exist in AD.
+- **Steps**:  
+  1. Send a POST request for a non-existent user.
+- **Expected result**:  
+  - The system returns an error message.
+- **Pass criteria**:  
+  - The correct error message is returned.
 
 ---
 
@@ -306,6 +399,27 @@
 - **Invalid Input:**
    - If the input is invalid, the system returns an error message specifying the issue.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful group creation**
+- **Scenario**: The user submits a valid group creation request.
+- **Steps**:  
+  1. Send a POST request with valid group details.
+  2. The system validates the request and creates the group in AD.
+- **Expected Result**:  
+  - The new group is created successfully in AD.
+- **Pass Criteria**:  
+  - A success confirmation with the group details is returned.
+
+**Acceptance test 2: Invalid input**
+- **Scenario**: The user submits invalid group details.
+- **Steps**:  
+  1. Send a POST request with invalid or missing details.
+- **Expected Result**:  
+  - The system returns an error message.
+- **Pass Criteria**:  
+  - The error message specifies the missing or invalid details.
+
 ---
 
 # Use Case 8: Disable or Enable User Account in Active Directory
@@ -322,25 +436,46 @@
 **Postconditions:**
 - The user account is enabled or disabled in Active Directory.
 
-**Main Flow:**
-1. **Initiate Enable/Disable Request:**
+**Main flow:**
+1. **Initiate enable/disable request:**
    - User sends a `PUT` request to the REST API with the user ID and the desired action (enable/disable).
 
-2. **Validate Input:**
+2. **Validate input:**
    - System checks if the user exists in AD.
    - If the user does not exist, an error message is returned.
 
-3. **Execute Action:**
+3. **Execute action:**
    - The system retrieves the enable/disable command from the database and updates the user account status in AD.
    - AD confirms the change.
 
-4. **Return Confirmation:**
+4. **Return confirmation:**
    - The system saves the result back to the database.
    - A success response is returned to the user.
 
-**Alternate Flows:**
+**Alternate flows:**
 - **User Not Found:**
    - If the user does not exist, the system returns an error message.
+
+**Acceptance Criteria**
+
+**Acceptance test 1: Successful action**
+- **Scenario**: The user submits a valid request to enable or disable an account.
+- **Steps**:  
+  1. Send a PUT request with valid user ID and action.
+  2. The system validates and processes the request.
+- **Expected Result**:  
+  - The account is enabled or disabled successfully in AD.
+- **Pass Criteria**:  
+  - A success confirmation is returned.
+
+**Acceptance test 2: User not found**
+- **Scenario**: The user does not exist in AD.
+- **Steps**:  
+  1. Send a PUT request for a non-existent user.
+- **Expected result**:  
+  - The system returns an error message ("User not found").
+- **Pass criteria**:  
+  - A clear error message is returned.
 
 ---
 
@@ -378,6 +513,27 @@
 - **User or Group Not Found:**
    - If the user or group does not exist, the system returns an error message.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful removal from the group**
+- **Scenario**: The user successfully adds or removes a user from a group.
+- **Steps**:  
+  1. Send a POST or DELETE request with valid user and group details.
+  2. The system validates and modifies the group membership.
+- **Expected result**:  
+  - The user's group membership is updated in AD.
+- **Pass criteria**:  
+  - A success confirmation with the updated details is returned.
+
+**Acceptance test 2: User or group not found**
+- **Scenario**: The user or group does not exist.
+- **Steps**:  
+  1. Send a POST or DELETE request for a non-existent user or group.
+- **Expected result**:  
+  - The system returns an error message indicating the missing entity.
+- **Pass criteria**:  
+  - A clear error message is returned.
+
 ---
 
 # Use Case 10: Assign Roles to Users in Active Directory
@@ -413,6 +569,7 @@
 **Alternate Flows:**
 -  **User or Role Not Found:**
    - If the user or role does not exist, the system returns an error message.
+
 
 ---
 
