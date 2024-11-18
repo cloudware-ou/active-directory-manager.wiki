@@ -1,4 +1,4 @@
-# Use Case 1: Create New User Account in Active Directory
+# Use Case 1: Create new user account in active directory
 
 **Related User Story:** As a user, I want to create new user accounts in AD through the REST API so that I can automate account management.
 
@@ -54,7 +54,7 @@
 
 ---
 
-# Use Case 2: Execute Command on Active Directory
+# Use Case 2: Execute command on Active Directory
 
 **Related User Story:** As a user, I want the system to execute commands in the correct order to ensure that dependent operations are handled correctly.
 
@@ -64,34 +64,69 @@
 
 **Preconditions:**
 - Commands are queued for processing.
+- The system has access to Active Directory and is authenticated to perform actions.
 
 **Postconditions:**
 - The command is executed successfully.
 
-**Main Flow:**
-1. **Submit Command:**
+**Main flow:**
+1. **Submit command:**
    - User sends a command request to the API.
 
-2. **Validate Command:**
+2. **Validate command:**
    - System checks the command format.
    - If validation fails, an error message is returned.
 
-3. **Queue Command:**
+3. **Queue command:**
    - If valid, the system places the command in the processing queue based on priority.
 
-4. **Execute Command:**
+4. **Execute command:**
    - The system processes the command in the correct order.
    - System executes the command against Active Directory.
 
 **Alternate Flows:**
-- **Command Validation Failure:**
+- **Command validation failure:**
   - If the command is invalid, the system returns an error message detailing the issue.
-- **Execution Error:**
+- **Execution error:**
   - If an error occurs during execution, the system logs the error and returns an appropriate error message to the user.
+
+## Acceptance criteria
+
+### Acceptance test 1: Successful command execution
+- **Scenario**: The user submits a valid command with correct format and parameters.
+- **Steps**:  
+  1. The user sends a POST request with a valid command.
+  2. The system validates the command format.
+  3. The system places the command in the processing queue.
+  4. The system executes the command against Active Directory.
+- **Expected result**:  
+  - The system successfully processes and executes the command.
+  - The system returns a success message with the result of the command.
+- **Pass criteria**:  
+  - The command is executed successfully, and the correct result is returned.
+
+### Acceptance test 2: Invalid command format
+- **Scenario**: The user submits a command with an invalid format.
+- **Steps**:  
+  1. The user sends a POST request with an invalid command.
+  2. The system validates the command.
+- **Expected Result**:  
+  - The system returns an error message indicating the issue with the command.
+- **Pass Criteria**:  
+  - The system correctly identifies the error and provides feedback to the user.
+
+### Acceptance Test 3: Command execution error
+- **Scenario**: An error occurs during the execution of the command.
+- **Steps**:  
+  1. The user sends a valid command, but the system encounters an error during execution.
+- **Expected Result**:  
+  - The system logs the error and returns an appropriate error message to the user.
+- **Pass Criteria**:  
+  - The system handles the error and provides the user with clear information about the failure.
 
 ---
 
-# Use Case 3: Query User Accounts in Active Directory
+# Use Case 3: Query user accounts in Active Directory
 
 **Related User Story:** As a user, I want to query user accounts in AD so that I can retrieve user details.
 
@@ -127,7 +162,7 @@
 
 ---
 
-# Use Case 4: Update User Account in Active Directory
+# Use Case 4: Update user account in Active Directory
 
 **Related User Story:** As a user, I want to update user account information in AD to keep user details current.
 
