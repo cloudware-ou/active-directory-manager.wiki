@@ -361,11 +361,6 @@
     - **Estimate:** 14 hours
     - **Priority:** Should-have
 
-- **Implement logic to perform user search based on attributes in AD**
-  - Develop the logic to search users by specified attributes in AD ([#41](../issues/41))
-    - **Estimate:** 14 hours
-    - **Priority:** Should-have
-
 - **Implement logic to update user information in AD**
   - Develop the logic to update user details in AD ([#11](../issues/11))
     - **Estimate:** 14 hours
@@ -392,12 +387,6 @@
     - **Estimate:** 10 hours
     - **Priority:** Must-have
 
-- **Implement logic for prioritizing urgent commands**
-  - Develop logic to handle and prioritize urgent command requests ([#38](../issues/38))
-    - **Estimate:** 10 hours
-    - **Priority:** Should-have
-
-
 - **Write validation rules for user account creation**
   - Develop validation rules to ensure correct user account creation ([#9](../issues/9))
     - **Estimate:** 8 hours
@@ -408,6 +397,15 @@
     - **Estimate:** 8 hours
     - **Priority:** Must-have
 
+- **Write test cases for core use cases**
+  - Develop test cases for core functionality and edge cases ([#61](../issues/61))
+    - **Estimate:** 4 hours
+    - **Priority:** Must-have
+
+- **Set up Jenkins pipeline**
+  - Configure Jenkins pipeline for continuous integration and deployment ([#62](../issues/62))
+    - **Estimate:** 4 hours
+    - **Priority:** Must-have
 
 ## Iteration 4
 
@@ -453,16 +451,26 @@
     - **Estimate:** 14 hours
     - **Priority:** Should-have
 
+- **Implement logic for prioritizing urgent commands**
+  - Develop logic to handle and prioritize urgent command requests ([#38](../issues/38))
+    - **Estimate:** 10 hours
+    - **Priority:** Should-have
+
+- **Implement logic to perform user search based on attributes in AD**
+  - Develop the logic to search users by specified attributes in AD ([#41](../issues/41))
+    - **Estimate:** 14 hours
+    - **Priority:** Should-have
+
 ### 3. Automated Testing
-- **Automate tests for core use cases**
+- **Automate tests for alluse cases**
   - Develop automated tests for core use cases to ensure system reliability ([#28](../issues/28))
     - **Estimate:** 12 hours
     - **Priority:** Should-have
 
 ### 4. Continuous Integration
-- **Set up Continuous Integration (CI) environment**
-  - Establish a CI environment to monitor version control, build the application, run automated tests, and deploy as necessary.
-    - **Estimate:** 10 hours
+- **Improove Continuous Integration (CI) environment**
+  - Make CI environment more user-friendly.
+    - **Estimate:** 5 hours
     - **Priority:** Must-have
 
 ### 5. Internal Acceptance Testing
@@ -475,6 +483,11 @@
 - **Verify non-functional requirements**
   - Document verification processes for performance and usability requirements.
     - **Estimate:** 8 hours
+    - **Priority:** Must-have
+
+- **Full documentation for SwaggerUI**
+  - Write comprehensive SwaggerUI documentation for the API. ([#63](../issues/63))
+    - **Estimate:** 5 hours
     - **Priority:** Must-have
 
 ### 7. Customer Feedback
