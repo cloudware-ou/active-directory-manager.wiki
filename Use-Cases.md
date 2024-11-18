@@ -90,9 +90,9 @@
 - **Execution error:**
   - If an error occurs during execution, the system logs the error and returns an appropriate error message to the user.
 
-## Acceptance criteria
+**Acceptance criteria**
 
-### Acceptance test 1: Successful command execution
+**Acceptance test 1: Successful command execution**
 - **Scenario**: The user submits a valid command with correct format and parameters.
 - **Steps**:  
   1. The user sends a POST request with a valid command.
@@ -105,7 +105,7 @@
 - **Pass criteria**:  
   - The command is executed successfully, and the correct result is returned.
 
-### Acceptance test 2: Invalid command format
+**Acceptance test 2: Invalid command format**
 - **Scenario**: The user submits a command with an invalid format.
 - **Steps**:  
   1. The user sends a POST request with an invalid command.
@@ -115,7 +115,7 @@
 - **Pass Criteria**:  
   - The system correctly identifies the error and provides feedback to the user.
 
-### Acceptance Test 3: Command execution error
+**Acceptance Test 3: Command execution error**
 - **Scenario**: An error occurs during the execution of the command.
 - **Steps**:  
   1. The user sends a valid command, but the system encounters an error during execution.
