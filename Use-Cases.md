@@ -933,7 +933,7 @@
 
 ---
 
-# Use Case 17: Log Command Execution Errors
+# Use Case 17: Log command execution errors
 **Related User Story:** As a user, I want a system to handle command execution errors and log them to provide feedback on failed operations.
 
 **Actors:**
@@ -959,6 +959,28 @@
 **Alternate Flows:**
 - **No Errors Encountered:**
    - If the command executes successfully, the system proceeds to log the success instead.
+
+**Acceptance criteria**
+
+**Acceptance test 1: Command execution error logged**
+- **Scenario**: An error occurs during command execution.
+- **Steps**:  
+  1. Send a command that will trigger an error in AD.
+  2. The system logs the error details and returns an error message.
+- **Expected result**:  
+  - The system logs the error and sends a corresponding message to the user.
+- **Pass criteria**:  
+  - The error details are logged successfully and an error message is returned to the user.
+
+**Acceptance test 2: Successful command execution**
+- **Scenario**: No errors occur during command execution.
+- **Steps**:  
+  1. Send a valid command to AD.
+  2. The system logs the success and no error occurs.
+- **Expected result**:  
+  - The system logs the success and completes the operation.
+- **Pass criteria**:  
+  - The success is logged and no errors are returned.
 
 ---
 
@@ -990,8 +1012,29 @@
 - **Invalid Input:**
    - If the input is invalid, the system returns an error message specifying the issues.
 
----
+**Acceptance criteria**
 
+**Acceptance test 1: Valid command inputs**
+- **Scenario**: The user submits a valid command.
+- **Steps**:  
+  1. Send a correctly formatted command request.
+  2. The system validates the inputs and executes the command.
+- **Expected Result**:  
+  - The command is successfully executed without issues.
+- **Pass Criteria**:  
+  - The command executes correctly and produces the expected outcome.
+
+**Acceptance test 2: Invalid command inputs**
+- **Scenario**: The user submits an invalid command.
+- **Steps**:  
+  1. Send a command with missing or incorrect inputs.
+  2. The system validates the inputs and returns an error message.
+- **Expected result**:  
+  - The system returns an error message detailing the invalid input.
+- **Pass criteria**:  
+  - The error message clearly identifies the input problem.
+
+---
 
 # Use Case 19: Update Command Status in Database
 
@@ -1021,10 +1064,31 @@
 - **Status Update Failure:**
    - If the status update fails, the system returns an error message to the user.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful status update**
+- **Scenario**: The system successfully updates the command status in the database.
+- **Steps**:  
+  1. Execute a command.
+  2. The system updates the command status in the database and returns the result to the user.
+- **Expected Result**:  
+  - The command status is updated to "success" or "failure."
+- **Pass Criteria**:  
+  - The system returns a success response with the updated status.
+
+**Acceptance test 2: Status update failure**
+- **Scenario**: The system fails to update the command status.
+- **Steps**:  
+  1. Execute a command.
+  2. The system fails to update the status in the database.
+- **Expected result**:  
+  - The system returns an error message indicating the status update failure.
+- **Pass criteria**:  
+  - An error message specifying the failure is returned.
 
 ---
 
-# Use Case 20: Container Management for Command Execution
+# Use Case 20: Container management for command execution
 
 **Related User Story:** As a user, I want the command execution environment to be isolated within Docker containers, ensuring that my Active Directory operations are secure and do not affect other system processes.
 
@@ -1057,6 +1121,28 @@
 **Alternate Flows:**
 - **Container Launch Failure:**
    - If the Docker container fails to launch, an error message is returned to the user.
+
+**Acceptance criteria**
+
+**Acceptance test 1: Successful command execution in docker**
+- **Scenario**: The user successfully executes a command in an isolated Docker container.
+- **Steps**:  
+  1. Submit a command to be executed.
+  2. The system launches a container, executes the command, and returns the result.
+- **Expected result**:  
+  - The command is executed in an isolated container, and the result is returned.
+- **Pass criteria**:  
+  - The container is launched and terminated successfully, and the command results are returned to the user.
+
+**Acceptance test 2: Container launch failure**
+- **Scenario**: The Docker container fails to launch.
+- **Steps**:  
+  1. Submit a command for execution.
+  2. The system fails to launch the Docker container.
+- **Expected result**:  
+  - An error message indicating the failure to launch the container is returned.
+- **Pass criteria**:  
+  - A clear error message specifying the issue with container launch is returned.
 
 ---
 
@@ -1092,6 +1178,27 @@
 - **Result Storage Failure:**
    - If the results cannot be stored, the system returns an error message detailing the issue.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Successful storage of results**
+- **Scenario**: The system successfully stores command results in the database.
+- **Steps**:  
+  1. Execute a command.
+  2. The system stores the results in the database and returns confirmation.
+- **Expected Result**:  
+  - The results are stored and accessible.
+- **Pass Criteria**:  
+  - The results are stored and a success confirmation is returned.
+
+**Acceptance test 2: Result storage failure**
+- **Scenario**: The system fails to store command results.
+- **Steps**:  
+  1. Execute a command.
+  2. The system fails to store the results.
+- **Expected Result**:  
+  - An error message indicating the failure to store results is returned.
+- **Pass Criteria**:  
+  - A clear error message specifying the issue is returned.
 
 ---
 
@@ -1126,6 +1233,27 @@
 - **HTTPS Configuration Failure:**
    - If the API is not configured to use HTTPS, the system returns an error message indicating that the request cannot be processed securely.
 
+**Acceptance criteria**
+
+**Acceptance test 1: Data transmission is encrypted**
+- **Scenario**: The system ensures data is encrypted during transmission.
+- **Steps**:  
+  1. Send an API request over HTTPS.
+  2. The system ensures that the data is encrypted.
+- **Expected Result**:  
+  - The data is encrypted and secure during transmission.
+- **Pass Criteria**:  
+  - HTTPS encryption is confirmed, and no data leaks are detected.
+
+**Acceptance test 2: HTTPS configuration failure**
+- **Scenario**: The API is not configured for HTTPS.
+- **Steps**:  
+  1. Attempt to access the API.
+  2. The system returns an error message indicating the lack of HTTPS configuration.
+- **Expected Result**:  
+  - An error message is returned indicating that secure communication cannot be established.
+- **Pass Criteria**:  
+  - A clear error message is returned.
 
 ---
 
@@ -1159,3 +1287,25 @@
 **Alternate Flows:**
 - **Documentation Not Found:**
    - If the documentation is unavailable, the user receives an error message indicating that it cannot be found.
+
+**Acceptance criteria**
+
+**Acceptance test 1: Successful access to documentation**
+- **Scenario**: The new user successfully accesses and reads the documentation.
+- **Steps**:  
+  1. The new user navigates to the documentation site.
+  2. The user reads and follows the documentation.
+- **Expected result**:  
+  - The user successfully navigates and uses the documentation for setup.
+- **Pass criteria**:  
+  - The user can follow the instructions and set up the applications.
+
+**Acceptance test 2: Documentation not found**
+- **Scenario**: The user cannot access the documentation.
+- **Steps**:  
+  1. The user tries to access the documentation.
+  2. The system returns an error message indicating that the documentation is unavailable.
+- **Expected result**:  
+  - An error message indicating the documentation is missing is returned.
+- **Pass criteria**:  
+  - The error message clearly indicates the issue.
