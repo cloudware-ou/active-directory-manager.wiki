@@ -7,27 +7,50 @@
 
 **Preconditions:**
 - The system is connected to Active Directory.
+- The REST API service is available and functional.
 
 **Postconditions:**
-- A new user account is created in Active Directory.
+- A new user account is created in Active Directory with the specified attributes.
 
 **Main Flow**
-1. **Initiate Account Creation:**
+1. **Initiate account creation:**
    - User sends a `POST` request to the REST API with the new user details.
    
-2. **Validate Input:**
+2. **Validate input:**
    - System checks if all required fields are provided.
    - System checks if all required fields have a correct format.
    - If validation is successful, the command is saved to the database.
    - If validation fails, an error message is returned.
 
-3. **Create User Account:**
+3. **Create user account:**
    - System retrieves the command from the database and executes it in AD to create the user account.
    - System confirms creation and returns a success response with the new user ID and saves the result back to the database.
 
-**Alternate Flows**
+**Alternate flows**
 - **Invalid Input:**
   - If the input is invalid, the system returns an error message specifying the issues.
+
+**Acceptance criteria**
+- **Acceptance test 1: successful user creation**
+- **Scenario**: Valid input with all required fields.
+- **Steps**:
+  1. Send a POST request with valid user details.
+  2. The system validates the input.
+  3. The system successfully creates the user in AD.
+- **Expected Result**:
+  - The new user account is created in AD.
+  - The system returns a success response.
+  - The result is stored in the database.
+- **Pass Criteria**: User account is created successfully, and the correct data is saved.
+
+**Acceptance test 2: invalid input**
+- **Scenario**: Missing required field or incorrect format.
+- **Steps**:
+  1. Send a POST request with missing or incorrect user details.
+- **Expected Result**:
+  - The system returns an error message specifying the issue.
+  - The request is not processed further.
+- **Pass Criteria**: The system rejects the input and provides feedback to the user.
 
 ---
 
