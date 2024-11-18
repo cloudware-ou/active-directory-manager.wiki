@@ -422,7 +422,7 @@
 - **Create validation rules for updating user details**
   - Develop validation rules for updating user information ([#12](../issues/12))
     - **Estimate:** 3 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Must-have
 
 - **Write test cases for core use cases**
