@@ -279,6 +279,11 @@
 
 ## Iteration 3
 
+### Meeting with a customer
+    - **Estimate:** 2 hours
+    - **Actual:** 2 hours
+
+
 ### 1. Core API Design
 - **Design REST API endpoint for deleting user accounts**
   - Create the API endpoint to delete user accounts from Active Directory (AD) ([#14](../issues/14))
