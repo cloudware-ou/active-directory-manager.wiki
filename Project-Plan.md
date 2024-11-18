@@ -288,135 +288,135 @@
 - **Design REST API endpoint for deleting user accounts**
   - Create the API endpoint to delete user accounts from Active Directory (AD) ([#14](../issues/14))
     - **Estimate:** 3 hours
-    - **Actual:**
+    - **Actual:** 1h
     - **Priority:** Should-have
 
 - **Design REST API endpoint to enable/disable user accounts in AD**
   - Create the API endpoint to enable or disable user accounts in AD ([#17](../issues/17))
     - **Estimate:** 3 hours
-    - **Actual:** 
+    - **Actual:** 20m
     - **Priority:** Should-have
 
 - **Design REST API endpoint to reset user passwords in AD**
   - Create the API endpoint for resetting user passwords ([#13](../issues/13))
     - **Estimate:** 3 hours
-    - **Actual:** 
+    - **Actual:** 1h
     - **Priority:** Should-have
 
 - **Design REST API endpoint for updating group details in AD**
   - Create the API endpoint to update group information ([#31](../issues/31))
     - **Estimate:** 3 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Should-have
 
 - **Design REST API endpoint for deleting groups in AD**
   - Create the API endpoint to delete groups from AD ([#33](../issues/33))
     - **Estimate:** 3 hours
-    - **Actual:**  
+    - **Actual:**  20m
     - **Priority:** Should-have
 
 - **Design REST API for updating user details in AD**
   - Create the API endpoint for updating user account information ([#10](../issues/10))
     - **Estimate:** 3 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Should-have
 
 - **Implement logic for user detail updates in AD**
   - Build logic for updating AD user information and synchronizing changes ([#11](../issues/11), [#12](../issues/12))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Must-have
 
 - **Design REST API endpoint to list members of a group**
   - Create the API endpoint to retrieve members of a specific group ([#35](../issues/35))
     - **Estimate:** 3 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Should-have
 
 - **Design REST API endpoint to search for users by attributes**
   - Create the API endpoint for searching users based on specific attributes ([#40](../issues/40))
     - **Estimate:** 3 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Should-have
 
 - **Design REST API endpoint for creating groups in AD**
   - Create the API endpoint to create new groups in AD ([#19](../issues/19))
     - **Estimate:** 3 hours
-    - **Actual:**  
+    - **Actual:**  20m
     - **Priority:** Should-have
 
 ### 2. Application Functionality
 - **Implement logic for deleting a user from AD**
   - Develop the backend logic to delete user accounts from AD ([#15](../issues/15))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Must-have
 
 - **Implement logic for password reset in AD**
   - Develop the logic to handle password reset requests for users in AD ([#16](../issues/16))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Must-have
 
 - **Implement logic for enabling/disabling accounts in AD**
   - Develop the logic to enable or disable user accounts in AD ([#18](../issues/18))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  20m
     - **Priority:** Should-have
 
 - **Implement logic for updating group information in AD**
   - Develop the logic to update group details in AD ([#32](../issues/32))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  20m
     - **Priority:** Should-have
 
 - **Implement logic for removing groups from AD**
   - Develop the logic to delete groups from AD ([#34](../issues/34))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  20m
     - **Priority:** Should-have
 
 - **Implement logic to retrieve group members from AD**
   - Develop the logic to list members of a specific group in AD ([#36](../issues/36))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Should-have
 
 - **Implement logic to update user information in AD**
   - Develop the logic to update user details in AD ([#11](../issues/11))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Must-have
 
 - **Implement logic for adding new groups to AD**
   - Develop the logic to add new groups to AD ([#20](../issues/20))
     - **Estimate:** 8 hours
-    - **Actual:**  
+    - **Actual:**  30m
     - **Priority:** Should-have
 
 ### 3. Validation and Error Handling
 - **Implement input validation for AD commands before execution**
   - Develop input validation logic for commands executed in AD ([#37](../issues/37))
     - **Estimate:** 5 hours
-    - **Actual:**  
+    - **Actual:**  30m
     - **Priority:** Must-have
 
 - **Implement error handling and logging for command execution**
   - Develop error handling and logging mechanisms for command executions ([#23](../issues/23))
     - **Estimate:** 6 hours
-    - **Actual:**  
+    - **Actual:**  5h
     - **Priority:** Must-have
 
 - **Implement logic to update command status after execution in AD**
   - Develop logic to update the status of commands post-execution ([#24](../issues/24))
     - **Estimate:** 4 hours
-    - **Actual:**  
+    - **Actual:**  1.5h
     - **Priority:** Must-have
 
 - **Write validation rules for user account creation**
   - Develop validation rules to ensure correct user account creation ([#9](../issues/9))
     - **Estimate:** 3 hours
-    - **Actual:**  
+    - **Actual:**  1h
     - **Priority:** Must-have
 
 - **Create validation rules for updating user details**
