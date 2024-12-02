@@ -24,4 +24,9 @@ Unauthorized users shouldn't have access to uploads. At the moment I can downloa
 ### Requirements
 The biggest problem is that signing doesn't work, unfortunately. I have communicated that issue with the team and the problem might be with the Smart-ID DEMO application itself. Although this is not clear at this point as the team hasn't received an answer for that question from the Smart-ID developers whom they have contacted.
 
-Due to this situation it is not clear how to test how application handles signed files.
+
+### Other
+Tests are absent.
+
+### Summary
+I would suggest to focus on delivering a working demo as right now there are problems UI and signing. A possibility to work with signed files should also be added. Tests should be added. If some functionality (like signing) cannot be delivered, this should be handled gracefully, for example by displaying an error message to the user. 
