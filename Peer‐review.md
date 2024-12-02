@@ -27,5 +27,5 @@ The biggest problem is that signing doesn't work, unfortunately. I have communic
 ### Other
 Tests are absent.
 
-### Summary
+## Summary
 I would suggest to focus on delivering a working demo as right now there are problems UI and signing. A possibility to work with signed files should also be added. Tests should be added. If some functionality (like signing) cannot be delivered, this should be handled gracefully, for example by displaying an error message to the user. 
