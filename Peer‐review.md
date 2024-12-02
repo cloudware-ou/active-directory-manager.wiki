@@ -18,8 +18,8 @@ Appropriate HTTP status codes should be used (https://www.baeldung.com/rest-api-
 
 Some business logic is in the Controller classes. It should be separated.
 
-Unauthorized users shouldn't have access to uploads. At the moment I can download files belonging to any user with simple GET request.
-
+Unauthorized users shouldn't have access to uploads. At the moment I can download files belonging to any user with a simple GET request.
+`curl http://localhost:8064/files?personalId=00000000000&fileName=test.txt`
 ### Requirements
 The biggest problem is that signing doesn't work, unfortunately. I have communicated that issue with the team and the problem might be with the Smart-ID DEMO application itself. Although this is not clear at this point as the team hasn't received an answer for that question from the Smart-ID developers whom they have contacted.
 
