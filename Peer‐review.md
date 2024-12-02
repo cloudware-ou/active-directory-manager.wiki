@@ -1,6 +1,9 @@
-It is not documented that in order for application to work you have to change baseURL to your machine's it address. Had to figure that out by inspecting the code. In fact `127.0.0.1` works perfectly fine for me so I don't understand why not just use it.
+# This is review of the project DigiDoc4Business as part of the course Software Project at the University of Tartu
 
-The `<Stack.Screen name="MyFiles" component={MyFiles} />` line is missing from the navigator, effectively breaking the signing process, as it fails to go from verification screen back to signing screen.
+## Issues found
+It is not documented that in order for application to work you have to change baseURL to your machine's IP address. Had to figure that out by inspecting the code.
 
-If you want to cancel signing by hitting 'back' arrow on the verification screen you are logged out.
+The `<Stack.Screen name="MyFiles" component={MyFiles} />` line is missing from the navigator, effectively breaking the signing process, as it fails to go from verification screen back to signing screen. Also when on MyFiles screen the 'back' button shouldn't lead back to the verification screen.
+
+If you want to cancel signing by hitting 'back' arrow on the verification screen you are logged out, which I assume is not an intended behavior.
 
