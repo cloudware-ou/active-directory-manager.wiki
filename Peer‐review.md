@@ -1,4 +1,5 @@
-# This is review of the project DigiDoc4Business as part of the course Software Project at the University of Tartu
+# DigiDoc4Business peer-review
+This is review of the project DigiDoc4Business as part of the course Software Project at the University of Tartu.
 
 ## Issues found
 
