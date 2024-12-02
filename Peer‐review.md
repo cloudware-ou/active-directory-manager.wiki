@@ -2,7 +2,7 @@
 This is review of the project DigiDoc4Business as part of the course Software Project at the University of Tartu.
 
 ### Installation
-Installation is fine. Possible improvements could include specifying the minimal Java version as well as to put installation instructions for Backend first (in order to avoid possible confusion when user tries to run frontend without backend active).
+Everything works fine.
 
 ### Frontend review
 It is not documented that in order for application to work you have to change baseURL to your machine's IP address. Had to figure that out by inspecting the code. In fact (at least when testing both the server and the client on the same machine) `127.0.0.1` could be used.
