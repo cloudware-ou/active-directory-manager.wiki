@@ -12,7 +12,7 @@ Upon 'successful' signing the user is not sent back to the MyFiles screen and is
 
 If you want to cancel signing by hitting 'back' arrow on the verification screen you are logged out, which I assume is not an intended behavior.
 
-# Backend review
+### Backend review
 Perhaps it would be better if backend, as a REST application, would always return data in JSON format when HTTP requests are made to it.
 
 Some bussiness logic is in the Controller classes. It should be separated.
