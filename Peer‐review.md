@@ -15,4 +15,6 @@ If you want to cancel signing by hitting 'back' arrow on the verification screen
 ### Backend review
 Perhaps it would be better if backend, as a REST application, would always return data in JSON format when HTTP requests are made to it.
 
+Appropriate HTTP status codes should be used (https://www.baeldung.com/rest-api-error-handling-best-practices) including on success. For example code 201 when file is uploaded. Consider using ResponseEntity for HTTP responses.
+
 Some bussiness logic is in the Controller classes. It should be separated.
