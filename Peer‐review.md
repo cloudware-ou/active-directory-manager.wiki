@@ -1,8 +1,6 @@
 # DigiDoc4Business peer-review
 This is review of the project DigiDoc4Business as part of the course Software Project at the University of Tartu.
 
-## Issues found
-
 ### Installation
 Installation is fine. Possible improvements could include specifying the minimal Java version as well as to put installation instructions for Backend first (in order to avoid possible confusion when user tries to run frontend without backend active).
 
@@ -18,7 +16,7 @@ Perhaps it would be better if backend, as a REST application, would always retur
 
 Appropriate HTTP status codes should be used (https://www.baeldung.com/rest-api-error-handling-best-practices) including on success. For example code 201 when file is uploaded. Consider using ResponseEntity for HTTP responses.
 
-Some bussiness logic is in the Controller classes. It should be separated.
+Some business logic is in the Controller classes. It should be separated.
 
 Unauthorized users shouldn't have access to uploads. At the moment I can download files belonging to any user with simple GET request.
 
