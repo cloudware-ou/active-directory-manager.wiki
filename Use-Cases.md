@@ -365,64 +365,7 @@
 
 ---
 
-# Use Case 7: Create New Group in Active Directory
-
-**Related User Story:** As a user, I want to create new groups in AD through the REST API to organize users efficiently.
-
-**Actors:**
-- User
-
-**Preconditions:**
-- The system is connected to Active Directory.
-- The user is authenticated and authorized to create groups.
-
-**Postconditions:**
-- A new group is created in Active Directory.
-
-**Main Flow:**
-1. **Initiate Group Creation Request:**
-   - User sends a `POST` request to the REST API with the new group details.
-
-2. **Validate Input:**
-   - System checks if all required fields are provided and valid.
-   - If validation fails, an error message is returned.
-
-3. **Create Group in AD:**
-   - The system retrieves the group creation command from the database and creates the group in AD.
-   - AD confirms group creation.
-
-4. **Return Confirmation:**
-   - The system saves the result back to the database.
-   - A success response with the group details is returned to the user.
-
-**Alternate Flows:**
-- **Invalid Input:**
-   - If the input is invalid, the system returns an error message specifying the issue.
-
-**Acceptance criteria**
-
-**Acceptance test 1: Successful group creation**
-- **Scenario**: The user submits a valid group creation request.
-- **Steps**:  
-  1. Send a POST request with valid group details.
-  2. The system validates the request and creates the group in AD.
-- **Expected Result**:  
-  - The new group is created successfully in AD.
-- **Pass Criteria**:  
-  - A success confirmation with the group details is returned.
-
-**Acceptance test 2: Invalid input**
-- **Scenario**: The user submits invalid group details.
-- **Steps**:  
-  1. Send a POST request with invalid or missing details.
-- **Expected Result**:  
-  - The system returns an error message.
-- **Pass Criteria**:  
-  - The error message specifies the missing or invalid details.
-
----
-
-# Use Case 8: Disable or Enable User Account in Active Directory
+# Use Case 7: Disable or Enable User Account in Active Directory
 
 **Related User Story:** As a user, I want to enable or disable user accounts in AD using the REST API to manage user access.
 
@@ -479,7 +422,7 @@
 
 ---
 
-# Use Case 9: Add or Remove Users from Groups in Active Directory
+# Use Case 8: Add or Remove Users from Groups in Active Directory
 
 **Related User Story:** As a user, I want to add or remove users from groups in AD via the REST API to manage group memberships.
 
@@ -536,7 +479,7 @@
 
 ---
 
-# Use Case 10: Assign Roles to Users in Active Directory
+# Use Case 9: Assign Roles to Users in Active Directory
 
 **Related User Story:** As a user, I want to assign roles to users in AD via the REST API to manage their access rights.
 
@@ -593,7 +536,7 @@
 
 ---
 
-# Use Case 11: Query role assignments in Active Directory
+# Use Case 10: Query role assignments in Active Directory
 
 **Related User Story:** As a user, I want to query role assignments in AD via the REST API to audit user permissions.
 
@@ -651,7 +594,7 @@
 
 ---
 
-# Use Case 12: View command execution status
+# Use Case 11: View command execution status
 
 **Related User Story:** As a user, I want to view the status of command execution in AD to monitor task completion.
 
@@ -707,7 +650,7 @@
 
 ---
 
-# Use Case 13: Create new group in Active Directory
+# Use Case 12: Create new group in Active Directory
 **Related User Story:** As a user, I want to create new groups in AD through the REST API to organize users efficiently.
 
 **Actors:**
@@ -763,7 +706,7 @@
 
 ---
 
-# Use Case 14: Delete group in Active Directory
+# Use Case 13: Delete group in Active Directory
 
 **Related User Story:** As a user, I want to delete groups in AD through the REST API to remove obsolete groups.
 
@@ -820,7 +763,7 @@
 
 ---
 
-# Use Case 15: List all members of a group in Active Directory
+# Use Case 14: List all members of a group in Active Directory
 
 **Related User Story:** As a user, I want to list all members of a group in AD using the REST API to audit group composition.
 
@@ -877,7 +820,7 @@
 
 ---
 
-# Use Case 16: Prioritize Command Execution in Active Directory
+# Use Case 15: Prioritize Command Execution in Active Directory
 
 **Related User Story:** As a user, I want the system to prioritize urgent commands when executing, ensuring critical operations are completed promptly.
 
@@ -933,7 +876,7 @@
 
 ---
 
-# Use Case 17: Log command execution errors
+# Use Case 16: Log command execution errors
 **Related User Story:** As a user, I want a system to handle command execution errors and log them to provide feedback on failed operations.
 
 **Actors:**
@@ -984,7 +927,7 @@
 
 ---
 
-# Use Case 18: Validate Command Inputs Before Execution
+# Use Case 17: Validate Command Inputs Before Execution
 **Related User Story:** As a user, I want the system to validate command inputs before execution to prevent invalid requests from being processed.
 
 **Actors:**
@@ -1036,7 +979,7 @@
 
 ---
 
-# Use Case 19: Update Command Status in Database
+# Use Case 18: Update Command Status in Database
 
 **Related User Story:** As a user, I want the system to update command status in the database after execution, so I know which commands have been completed and their outcomes.
 
@@ -1088,7 +1031,7 @@
 
 ---
 
-# Use Case 20: Container management for command execution
+# Use Case 19: Container management for command execution
 
 **Related User Story:** As a user, I want the command execution environment to be isolated within Docker containers, ensuring that my Active Directory operations are secure and do not affect other system processes.
 
@@ -1147,7 +1090,7 @@
 ---
 
 
-# Use Case 21: Store Command Results in Database
+# Use Case 20: Store Command Results in Database
 **Related User Story:** As a user, I want the system to write the results of executed commands back to the database to make them accessible to the REST API.
 
 **Actors:**
@@ -1203,7 +1146,7 @@
 ---
 
 
-# Use Case 22: Ensure Data Encryption for API Requests
+# Use Case 21: Ensure Data Encryption for API Requests
 **Related User Story:** As a user, I want all data transmitted to and from the API to be encrypted using HTTPS, ensuring that my data is secure during access.
 
 **Actors:**
@@ -1258,7 +1201,7 @@
 ---
 
 
-# Use Case 23: Documentation Access for New Users
+# Use Case 22: Documentation Access for New Users
 
 **Related User Story:** As a new user, I want detailed documentation for setup, configuration, and usage so that I can deploy and use both applications without confusion.
 
