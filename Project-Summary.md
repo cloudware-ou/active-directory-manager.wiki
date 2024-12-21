@@ -1,4 +1,4 @@
-# Project Summary (Active Directory Manager)
+# Project Summary
 
 ## 1. What Went Well
 
@@ -53,7 +53,9 @@ As a member of the team, my primary responsibilities included:
 ### Requirements Development
 - Played a key role in gathering, analyzing, and documenting project requirements.
 
----
+Below you can see Jenkins pipeline interface and my amount of commits.
+![](https://imgur.com/wANNcSL)
+![](https://imgur.com/ilOm35X)
 
 ## Role and Responsibilities (Arkadi Statsenko)
 
@@ -64,3 +66,4 @@ As a member of the team, my primary responsibilities included:
 - Peer-review of another project (Digidoc for business).
 
 GitHub statistics:
+![](https://imgur.com/nBKzgFU)
