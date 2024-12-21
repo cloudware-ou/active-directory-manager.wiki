@@ -66,4 +66,5 @@ As a member of the team, my primary responsibilities included:
 - Peer-review of another project (Digidoc for business).
 
 GitHub statistics:
+
 ![](https://gooserave.eu/media/arkadst.png)
