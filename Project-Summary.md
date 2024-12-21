@@ -54,6 +54,7 @@ As a member of the team, my primary responsibilities included:
 - Played a key role in gathering, analyzing, and documenting project requirements.
 
 Below you can see Jenkins pipeline interface and my amount of commits.
+
 ![](https://gooserave.eu/media/nfilin10.png)
 ![](https://gooserave.eu/media/adm-jenkins.png)
 
