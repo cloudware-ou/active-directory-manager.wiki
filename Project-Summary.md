@@ -54,8 +54,8 @@ As a member of the team, my primary responsibilities included:
 - Played a key role in gathering, analyzing, and documenting project requirements.
 
 Below you can see Jenkins pipeline interface and my amount of commits.
-![](https://imgur.com/wANNcSL)
-![](https://imgur.com/ilOm35X)
+![](https://gooserave.eu/media/nfilin10.png)
+![](https://gooserave.eu/media/adm-jenkins.png)
 
 ## Role and Responsibilities (Arkadi Statsenko)
 
@@ -66,4 +66,4 @@ As a member of the team, my primary responsibilities included:
 - Peer-review of another project (Digidoc for business).
 
 GitHub statistics:
-![](https://imgur.com/nBKzgFU)
+![](https://gooserave.eu/media/arkadst.png)
