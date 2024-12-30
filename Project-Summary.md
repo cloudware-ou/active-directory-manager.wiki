@@ -69,3 +69,19 @@ As a member of the team, my primary responsibilities included:
 GitHub statistics:
 
 ![](https://gooserave.eu/media/arkadst.png)
+
+## Role and Responsibilities (Alina Gudkova)
+
+As a member of the team, my primary responsibilities included:
+- Outlining the project plan and drafting the product vision.
+- Preparing release notes.
+- Performing non-functional requirements verification, peer-review response.
+- Ensuring the system reflects the functionality outlined in our plan.
+ 
+## Role and Responsibilities (Artemi Sotskov)
+
+As a member of the team, my primary responsibilities included:
+- Preparing documentation for the presentations.
+- Peer-review response, performing non-functional requirements verification.
+- Documentation of the project.
+- Testing the application.
